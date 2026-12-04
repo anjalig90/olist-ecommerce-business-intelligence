@@ -1,6 +1,6 @@
 # Olist | Marketplace Business Intelligence
 
-AI-assisted portfolio case study using the historical Brazilian Olist marketplace dataset (2016–2018). Demonstrates relational ETL, SQL, Python, reporting, statistical analysis and forecasting.
+Personal portfolio case study using the historical Brazilian Olist marketplace dataset (2016–2018). Demonstrates relational ETL, SQL, Python, reporting, statistical analysis and forecasting.
 
 ## Reproduce
 Download the nine CSVs as a ZIP from https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce. Keep the ZIP outside Git. From repository root, run:
