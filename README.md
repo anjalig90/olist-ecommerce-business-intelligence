@@ -6,7 +6,7 @@
 
 [![Open Streamlit dashboard](https://img.shields.io/badge/Streamlit-Open%20dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://olist-ecommerce-business-intelligence-auddbipr6q4wuerp8kwrzz.streamlit.app/)
 
-[Explore the deployed dashboard](https://olist-ecommerce-business-intelligence-auddbipr6q4wuerp8kwrzz.streamlit.app/) — ten business areas, interactive filters and downloadable reports. Deployment URL supplied by the project owner; independent live runtime verification and screenshots are pending.
+[Explore the deployed dashboard](https://olist-ecommerce-business-intelligence-auddbipr6q4wuerp8kwrzz.streamlit.app/) — ten business areas, interactive filters and downloadable reports. Automated dashboard smoke tests passed; live browser verification and screenshots remain pending.
 
 ## Executive summary
 A personal portfolio case study analyzing historical Brazilian marketplace transactions (2016–2018). The project converts nine relational CSV sources into a reproducible analytical database, 150 SQL metric-by-segment questions, five additional advanced SQL analyses, three executed notebooks, management reports and an interactive dashboard application.
@@ -86,13 +86,19 @@ Three facts at distinct grains, four unique dimension keys. Relationships are lo
 
 All five advanced result CSVs are published in reports/technique_1.csv through reports/technique_5.csv. The local execution recorded 1,688 result rows across these analyses. The dashboard source is published; live runtime and native Power BI validation remain outstanding.
 
+## Advanced business analytics
+
+[Executed customer, basket, seller and journey findings](docs/analyst-findings.md) | [Reproduction script](src/analyst_final.py) | [Power BI report specification](docs/power-bi-analyst.md).
+
+The local historical warehouse run produced four customer segments, 18 category pairs, 627 seller scorecards and three journey stages. Native Power BI authoring remains pending.
+
 ## Enterprise extensions
 
 - [Operational guide](docs/enterprise.md): batch ETL, RFM, quality checks, SQL benchmark, FastAPI, template-based assistant and Docker.
 - [Proposed A/B experiment](docs/experiment.md)
 - [Business case study](docs/case-study.md)
 - [Career materials and presentation outlines](docs/career-materials.md)
-- [Enterprise CI](.github/workflows/enterprise.yml): synthetic database tests, API checks and Docker build. Full historical-data extension execution is pending.
+- [Enterprise CI](.github/workflows/enterprise.yml): synthetic database tests, API checks and Docker build. Enterprise CI passed synthetic database and API tests and Docker build; full historical-data enterprise pipeline execution remains pending.
 
 ## Reproduce locally
 Download the nine CSVs as a ZIP from the [original Olist dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Keep the raw ZIP outside Git.
