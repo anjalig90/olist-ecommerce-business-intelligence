@@ -1,0 +1,6 @@
+Tracked files scanned: 75
+Matching files: 2
+reports/management.xlsx: 3 matches; review context
+reports/management_enhanced.xlsx: 3 matches; review context
+Skipped non-text or unreadable files:
+Scope: current tracked working tree; not history, image OCR or PDF content. Audit script and report excluded.
