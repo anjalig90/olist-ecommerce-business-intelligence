@@ -1,5 +1,5 @@
 # Olist | Marketplace Business Intelligence
-AI-assisted portfolio case study using the historical Brazilian marketplace dataset (2016–2018). Not employment experience.
+portfolio case study using the historical Brazilian marketplace dataset (2016–2018). Not employment experience.
 
 ## Results
 99,441 orders; 96,478 delivered; 96,096 unique customer identifiers; R$13.59M merchandise value; R$16.01M recorded payments; 8.11% late delivery among delivered orders with known dates. Late versus on-time mean review: 2.57 versus 4.29. Association is not causation.
