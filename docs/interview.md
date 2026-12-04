@@ -11,4 +11,4 @@
 10. How would you test retention? Randomize eligible buyers, predefine outcome and window, monitor sample ratio and uncertainty.
 11. How would you reconcile payment differences? Compare order-level aggregates and exception records; investigate source semantics before assigning cause.
 12. What would production require? Data contracts, incremental loads, richer dimensions, monitoring, access controls and longer forecast evaluation.
-13. How would you explain your contribution? This is AI-assisted portfolio work; describe only steps you personally reproduced and understand.
+13. How would you explain your contribution? Describe the implementation steps you have personally reproduced and can explain.
