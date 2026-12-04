@@ -1,0 +1,2 @@
+# Dimensional model
+Order fact: one row per order; customer_id and month link to unique customer-record and month dimensions. customer_unique_id identifies repeat buyers. Item fact: one row per order/item, linked to product and seller dimensions. Payment fact: one row per order/payment sequence. Aggregate items and payments separately before joining to order grain; direct fact-to-fact joins multiply values. Four dimension keys and referential integrity checks passed locally. This is a minimal constellation, not a full production warehouse; seller dimension contains IDs only.
