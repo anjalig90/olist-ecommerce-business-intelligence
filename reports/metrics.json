@@ -1,0 +1,22 @@
+{
+  "orders": 99441,
+  "delivered": 96478,
+  "unique_customers": 96096,
+  "gmv": 13591643.7,
+  "freight": 2251909.54,
+  "payments": 16008872.120000001,
+  "delivered_gmv": 13221498.11,
+  "late_rate_delivered_known": 0.08112366538820359,
+  "median_delivery_days": 10.217476851851853,
+  "repeat_customer_rate_delivered": 0.03000278497825575,
+  "late_review_mean": 2.566505678109907,
+  "on_time_review_mean": 4.294292012144172,
+  "late_review_n": 7661,
+  "on_time_review_n": 88163,
+  "mann_whitney_p": 0,
+  "forecast_naive_mae": 67532.38999999997,
+  "forecast_rolling3_mae": 82873.80444444448,
+  "orders_without_items": 775,
+  "orders_without_payments": 1,
+  "payment_minus_item_and_freight": 165318.88000000175
+}
