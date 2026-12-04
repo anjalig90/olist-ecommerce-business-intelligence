@@ -92,6 +92,12 @@ All five advanced result CSVs are published in reports/technique_1.csv through r
 
 The local historical warehouse run produced four customer segments, 18 category pairs, 627 seller scorecards and three journey stages. Native Power BI authoring remains pending.
 
+## Final analyst release
+
+[Measured validation and decision plan](docs/final-release.md) · [Final analytics source](src/final_metrics.py) · [Percentile RFM summary](reports/rfm_percentile.csv).
+
+Fresh local source rebuild passed 150 business queries and dimension checks. Composite index benchmark: 12.61 ms to 4.69 ms median, identical result. Extended forecasting covers 14 months. Native Power BI and live browser validation remain pending.
+
 ## Enterprise extensions
 
 - [Operational guide](docs/enterprise.md): batch ETL, RFM, quality checks, SQL benchmark, FastAPI, template-based assistant and Docker.
