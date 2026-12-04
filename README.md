@@ -1,9 +1,75 @@
-# Olist | Marketplace Business Intelligence
+# Olist | Enterprise Marketplace Business Intelligence
 
-Personal portfolio case study using the historical Brazilian Olist marketplace dataset (2016–2018). Demonstrates relational ETL, SQL, Python, reporting, statistical analysis and forecasting.
+**SQL · Python · SQLite · Dimensional Modeling · Excel · Streamlit · Statistical Analysis**
 
-## Reproduce
-Download the nine CSVs as a ZIP from https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce. Keep the ZIP outside Git. From repository root, run:
+## Executive summary
+A personal portfolio case study analyzing historical Brazilian marketplace transactions (2016–2018). The project converts nine relational CSV sources into a reproducible analytical database, 150 SQL metric-by-segment questions, two executed notebooks, management reports and an interactive dashboard application.
+
+| Orders | Merchandise value | Recorded payments | Late delivery rate |
+|---:|---:|---:|---:|
+| 99,441 | R$13.59M | R$16.01M | 8.11% |
+
+## Business objectives
+- Quantify marketplace demand and merchandise value by time, category and geography.
+- Evaluate customer retention, fulfillment reliability and review outcomes.
+- Understand payment composition and identify reconciliation exceptions.
+- Compare simple forecasting baselines using chronological validation.
+
+## Architecture
+```mermaid
+flowchart TD
+ A[9 historical source CSVs] --> B[Python profiling and ETL]
+ B --> C[Order-level aggregation and reconciliation]
+ B --> D[Item and payment facts]
+ C --> E[SQLite analytical database]
+ D --> E
+ E --> F[Four dimensions and 150 SQL questions]
+ F --> G[CSV and JSON results]
+ E --> H[Jupyter notebooks]
+ G --> I[Streamlit dashboard]
+ G --> J[Excel management report]
+```
+
+## SQL data model
+```mermaid
+erDiagram
+ DIM_CUSTOMER ||--o{ FACT_ORDER : customer_id
+ DIM_MONTH ||--o{ FACT_ORDER : month
+ DIM_PRODUCT ||--o{ FACT_ITEM : product_id
+ DIM_SELLER ||--o{ FACT_ITEM : seller_id
+ FACT_ORDER ||--o{ FACT_ITEM : logical_order_id
+ FACT_ORDER ||--o{ FACT_PAYMENT : logical_order_id
+```
+Three facts at distinct grains, four unique dimension keys. Relationships are logical rather than declared foreign-key constraints. Item and payment records are aggregated separately to avoid fanout. See [detailed ER diagram, keys and SQL example](docs/model.md).
+
+## Key findings
+| Finding | Result | Business implication |
+|---|---:|---|
+| Delivered orders | 96,478 | Use delivered cohort for fulfillment metrics |
+| Median delivery time | 10.22 days | Monitor delivery exceptions |
+| Late vs on-time mean review | 2.57 vs 4.29 | Investigate fulfillment reliability; association is not causation |
+| Repeat buyer rate | 3.00% | Evaluate prospective retention experiments |
+| Naive vs rolling-3 forecast MAE | R$67,532 vs R$82,874 | Extend chronological backtesting |
+| Orders missing item records | 775 | Investigate source completeness |
+| Orders missing payment records | 1 | Reconcile exceptions |
+| Payments minus merchandise and freight | R$165,318.88 | Unresolved difference, not profit or loss |
+
+## Explore the project
+| Component | Link |
+|---|---|
+| Detailed methodology and KPI dictionary | [Methodology](docs/methodology.md) |
+| SQL model and ERD | [Data model](docs/model.md) |
+| Initial 55 SQL questions | [SQL](sql/business_questions.sql) |
+| Additional 95 SQL questions | [SQL](sql/advanced_questions.sql) |
+| Executed notebooks | [Notebooks](notebooks/) |
+| Calculated results and Excel workbook | [Reports](reports/) |
+| Dashboard source | [Streamlit](dashboards/app.py) |
+| Business recommendations | [Recommendations](docs/recommendations.md) |
+| Power BI implementation | [Guide](docs/power-bi.md) |
+| Reproducibility audit | [Audit](docs/audit.md) |
+
+## Reproduce locally
+Download the nine CSVs as a ZIP from the [original Olist dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Keep the raw ZIP outside Git.
 ```sh
 python -m pip install -r requirements.txt
 python src/analyze.py /path/to/archive.zip
@@ -12,11 +78,9 @@ python src/questions.py
 python src/advanced_questions.py
 streamlit run dashboards/app.py
 ```
-## Results
-99,441 orders; BRL 13.59M merchandise value across all statuses; 8.11% late rate among delivered orders with known dates. See reports/metrics.json and reports/advanced_answers.csv. The 150 SQL questions comprise 55 initial and 95 additional metric-by-segment analyses. Null results mean unavailable, not zero.
 
-## Limitations
-GMV is not corporate revenue or profit. Observational associations are not causal. Forecast evaluation covers three months only. Raw data is not redistributed. SQLite is the executed SQL dialect; native Power BI and Streamlit runtime require separate validation. AI-assisted implementation, not employment experience.
+## Validation and limitations
+The recorded local audit reports source total reconciliation, four dimension integrity checks, execution of 150 queries and two notebooks. The dashboard runtime, native PBIX and clean-clone reproducibility have not been validated. The data is historical; GMV is not corporate revenue or profit; missing values are not zeros. Forecast evaluation is limited to three months. This is a portfolio case study, not employment experience. Raw data is not redistributed.
 
-## Validation
-See docs/audit.md. Both notebooks were re-executed, and all 150 queries reran from the original archive. Dashboard runtime remains unverified.
+## Future improvements
+Daily calendar and conformed dimensions, explicit SQL constraints, incremental ingestion, data contracts, automated dashboard tests, expanded forecasting and a prospective retention experiment.
