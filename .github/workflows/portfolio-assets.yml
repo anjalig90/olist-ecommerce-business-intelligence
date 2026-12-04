@@ -1,0 +1,35 @@
+name: Portfolio release assets
+on:
+  push:
+    paths:
+      - '.github/workflows/portfolio-assets.yml'
+      - 'src/portfolio_assets.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install python-pptx playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python src/portfolio_assets.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portfolio-assets
+          path: |
+            docs/Olist_Executive_Presentation.pptx
+            docs/screenshots/
+            docs/repository-audit.txt
+      - name: Publish verified assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/Olist_Executive_Presentation.pptx docs/repository-audit.txt
+          if [ -d docs/screenshots ]; then git add docs/screenshots; fi
+          git diff --cached --quiet || (git commit -m "Publish executive presentation and portfolio validation assets" && git push)
