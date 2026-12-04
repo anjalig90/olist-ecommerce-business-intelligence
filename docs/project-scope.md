@@ -1,6 +1,6 @@
 # Project scope — work in progress
 
-AI-assisted portfolio project using the historical Olist Brazilian E-Commerce public dataset: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce.
+Personal portfolio project using the historical Olist Brazilian E-Commerce public dataset: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce.
 
 Planned workflow: source validation, relational data profiling, ETL, dimensional modeling, SQL and Python analysis, reconciliation, customer segmentation, delivery and seller analytics, forecasting, Excel reporting, dashboards, and Power BI implementation instructions.
 
