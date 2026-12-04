@@ -1,0 +1,1047 @@
+[
+  {
+    "id": 1,
+    "question": "What is order count by purchase month?",
+    "groups": 25,
+    "sample": [
+      [
+        "2016-09",
+        4
+      ],
+      [
+        "2016-10",
+        324
+      ],
+      [
+        "2016-12",
+        1
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What is unique customers by purchase month?",
+    "groups": 25,
+    "sample": [
+      [
+        "2016-09",
+        4
+      ],
+      [
+        "2016-10",
+        321
+      ],
+      [
+        "2016-12",
+        1
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "question": "What is merchandise value by purchase month?",
+    "groups": 25,
+    "sample": [
+      [
+        "2016-09",
+        267.36
+      ],
+      [
+        "2016-10",
+        49507.66
+      ],
+      [
+        "2016-12",
+        10.9
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What is freight value by purchase month?",
+    "groups": 25,
+    "sample": [
+      [
+        "2016-09",
+        87.39
+      ],
+      [
+        "2016-10",
+        7301.18
+      ],
+      [
+        "2016-12",
+        8.72
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What is recorded payments by purchase month?",
+    "groups": 25,
+    "sample": [
+      [
+        "2016-09",
+        252.24
+      ],
+      [
+        "2016-10",
+        59090.48
+      ],
+      [
+        "2016-12",
+        19.62
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "question": "What is mean merchandise value per order with items by purchase month?",
+    "groups": 25,
+    "sample": [
+      [
+        "2016-09",
+        89.12
+      ],
+      [
+        "2016-10",
+        160.73915584415585
+      ],
+      [
+        "2016-12",
+        10.9
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What is mean order review by purchase month?",
+    "groups": 25,
+    "sample": [
+      [
+        "2016-09",
+        1.0
+      ],
+      [
+        "2016-10",
+        3.561128526645768
+      ],
+      [
+        "2016-12",
+        5.0
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "question": "What is item count by purchase month?",
+    "groups": 25,
+    "sample": [
+      [
+        "2016-09",
+        6.0
+      ],
+      [
+        "2016-10",
+        363.0
+      ],
+      [
+        "2016-12",
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "question": "What is orders missing items by purchase month?",
+    "groups": 25,
+    "sample": [
+      [
+        "2016-09",
+        1
+      ],
+      [
+        "2016-10",
+        16
+      ],
+      [
+        "2016-12",
+        0
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "question": "What is orders missing payments by purchase month?",
+    "groups": 25,
+    "sample": [
+      [
+        "2016-09",
+        1
+      ],
+      [
+        "2016-10",
+        0
+      ],
+      [
+        "2016-12",
+        0
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "question": "What is order count by customer state?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        81
+      ],
+      [
+        "AL",
+        413
+      ],
+      [
+        "AM",
+        148
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "question": "What is unique customers by customer state?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        77
+      ],
+      [
+        "AL",
+        401
+      ],
+      [
+        "AM",
+        143
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "question": "What is merchandise value by customer state?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        15982.95
+      ],
+      [
+        "AL",
+        80314.81
+      ],
+      [
+        "AM",
+        22356.84
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "question": "What is freight value by customer state?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        3686.75
+      ],
+      [
+        "AL",
+        15914.59
+      ],
+      [
+        "AM",
+        5478.89
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "question": "What is recorded payments by customer state?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        19680.62
+      ],
+      [
+        "AL",
+        96962.06
+      ],
+      [
+        "AM",
+        27966.93
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "question": "What is mean merchandise value per order with items by customer state?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        197.32037037037037
+      ],
+      [
+        "AL",
+        195.41316301703162
+      ],
+      [
+        "AM",
+        152.0873469387755
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "question": "What is mean order review by customer state?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        4.049382716049383
+      ],
+      [
+        "AL",
+        3.7609756097560973
+      ],
+      [
+        "AM",
+        4.205479452054795
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "question": "What is item count by customer state?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        92.0
+      ],
+      [
+        "AL",
+        444.0
+      ],
+      [
+        "AM",
+        165.0
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "question": "What is orders missing items by customer state?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        0
+      ],
+      [
+        "AL",
+        2
+      ],
+      [
+        "AM",
+        1
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "question": "What is orders missing payments by customer state?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        0
+      ],
+      [
+        "AL",
+        0
+      ],
+      [
+        "AM",
+        0
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "question": "What is order count by order status?",
+    "groups": 8,
+    "sample": [
+      [
+        "approved",
+        2
+      ],
+      [
+        "canceled",
+        625
+      ],
+      [
+        "created",
+        5
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "question": "What is unique customers by order status?",
+    "groups": 8,
+    "sample": [
+      [
+        "approved",
+        2
+      ],
+      [
+        "canceled",
+        616
+      ],
+      [
+        "created",
+        5
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "question": "What is merchandise value by order status?",
+    "groups": 8,
+    "sample": [
+      [
+        "approved",
+        209.60000000000002
+      ],
+      [
+        "canceled",
+        95235.27
+      ],
+      [
+        "created",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "question": "What is freight value by order status?",
+    "groups": 8,
+    "sample": [
+      [
+        "approved",
+        31.480000000000004
+      ],
+      [
+        "canceled",
+        10650.45
+      ],
+      [
+        "created",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "question": "What is recorded payments by order status?",
+    "groups": 8,
+    "sample": [
+      [
+        "approved",
+        241.08
+      ],
+      [
+        "canceled",
+        143255.6
+      ],
+      [
+        "created",
+        688.1
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "question": "What is mean merchandise value per order with items by order status?",
+    "groups": 8,
+    "sample": [
+      [
+        "approved",
+        104.80000000000001
+      ],
+      [
+        "canceled",
+        206.58409978308026
+      ],
+      [
+        "created",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "question": "What is mean order review by order status?",
+    "groups": 8,
+    "sample": [
+      [
+        "approved",
+        2.5
+      ],
+      [
+        "canceled",
+        1.8
+      ],
+      [
+        "created",
+        2.3333333333333335
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "question": "What is item count by order status?",
+    "groups": 8,
+    "sample": [
+      [
+        "approved",
+        3.0
+      ],
+      [
+        "canceled",
+        542.0
+      ],
+      [
+        "created",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "question": "What is orders missing items by order status?",
+    "groups": 8,
+    "sample": [
+      [
+        "approved",
+        0
+      ],
+      [
+        "canceled",
+        164
+      ],
+      [
+        "created",
+        5
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "question": "What is orders missing payments by order status?",
+    "groups": 8,
+    "sample": [
+      [
+        "approved",
+        0
+      ],
+      [
+        "canceled",
+        0
+      ],
+      [
+        "created",
+        0
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "question": "What is late delivery fraction by purchase month for delivered orders?",
+    "groups": 23,
+    "sample": [
+      [
+        "2016-09",
+        1.0
+      ],
+      [
+        "2016-10",
+        0.011320754716981131
+      ],
+      [
+        "2016-12",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "question": "What is mean delivery days by purchase month for delivered orders?",
+    "groups": 23,
+    "sample": [
+      [
+        "2016-09",
+        54.81319444444444
+      ],
+      [
+        "2016-10",
+        19.600558787561145
+      ],
+      [
+        "2016-12",
+        4.693020833333334
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "question": "What is delivered order count by purchase month for delivered orders?",
+    "groups": 23,
+    "sample": [
+      [
+        "2016-09",
+        1
+      ],
+      [
+        "2016-10",
+        265
+      ],
+      [
+        "2016-12",
+        1
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "question": "What is mean delivered review by purchase month for delivered orders?",
+    "groups": 23,
+    "sample": [
+      [
+        "2016-09",
+        1.0
+      ],
+      [
+        "2016-10",
+        4.011450381679389
+      ],
+      [
+        "2016-12",
+        5.0
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "question": "What is delivered merchandise value by purchase month for delivered orders?",
+    "groups": 23,
+    "sample": [
+      [
+        "2016-09",
+        134.97
+      ],
+      [
+        "2016-10",
+        40325.11
+      ],
+      [
+        "2016-12",
+        10.9
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "question": "What is late delivery fraction by customer state for delivered orders?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        0.0375
+      ],
+      [
+        "AL",
+        0.23929471032745592
+      ],
+      [
+        "AM",
+        0.041379310344827586
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "question": "What is mean delivery days by customer state for delivered orders?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        21.035712962962965
+      ],
+      [
+        "AL",
+        24.543855361974067
+      ],
+      [
+        "AM",
+        26.42599090038314
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "question": "What is delivered order count by customer state for delivered orders?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        80
+      ],
+      [
+        "AL",
+        397
+      ],
+      [
+        "AM",
+        145
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "question": "What is mean delivered review by customer state for delivered orders?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        4.0875
+      ],
+      [
+        "AL",
+        3.8527918781725887
+      ],
+      [
+        "AM",
+        4.243055555555555
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "question": "What is delivered merchandise value by customer state for delivered orders?",
+    "groups": 27,
+    "sample": [
+      [
+        "AC",
+        15930.97
+      ],
+      [
+        "AL",
+        78855.72
+      ],
+      [
+        "AM",
+        22155.84
+      ]
+    ]
+  },
+  {
+    "id": 41,
+    "question": "What is merchandise value by category?",
+    "groups": 72,
+    "sample": [
+      [
+        "health_beauty",
+        1258681.34
+      ],
+      [
+        "watches_gifts",
+        1205005.68
+      ],
+      [
+        "bed_bath_table",
+        1036988.68
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "question": "What is item count by category?",
+    "groups": 72,
+    "sample": [
+      [
+        "bed_bath_table",
+        11115
+      ],
+      [
+        "health_beauty",
+        9670
+      ],
+      [
+        "sports_leisure",
+        8641
+      ]
+    ]
+  },
+  {
+    "id": 43,
+    "question": "What is orders by category?",
+    "groups": 72,
+    "sample": [
+      [
+        "bed_bath_table",
+        9417
+      ],
+      [
+        "health_beauty",
+        8836
+      ],
+      [
+        "sports_leisure",
+        7720
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "question": "What is mean item price by category?",
+    "groups": 72,
+    "sample": [
+      [
+        "computers",
+        1098.3405418719212
+      ],
+      [
+        "small_appliances_home_oven_and_coffee",
+        624.2856578947368
+      ],
+      [
+        "home_appliances_2",
+        476.1249579831933
+      ]
+    ]
+  },
+  {
+    "id": 45,
+    "question": "What is freight value by category?",
+    "groups": 72,
+    "sample": [
+      [
+        "bed_bath_table",
+        204693.04
+      ],
+      [
+        "health_beauty",
+        182566.73
+      ],
+      [
+        "furniture_decor",
+        172749.3
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "question": "What is merchandise value by seller_id?",
+    "groups": 3095,
+    "sample": [
+      [
+        "4869f7a5dfa277a7dca6462dcf3b52b2",
+        229472.63
+      ],
+      [
+        "53243585a1d6dc2643021fd1853d8905",
+        222776.05
+      ],
+      [
+        "4a3ca9315b744ce9f8e9374361493884",
+        200472.92
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "question": "What is item count by seller_id?",
+    "groups": 3095,
+    "sample": [
+      [
+        "6560211a19b47992c3666cc44a7e94c0",
+        2033
+      ],
+      [
+        "4a3ca9315b744ce9f8e9374361493884",
+        1987
+      ],
+      [
+        "1f50f920176fa81dab994f9023523100",
+        1931
+      ]
+    ]
+  },
+  {
+    "id": 48,
+    "question": "What is orders by seller_id?",
+    "groups": 3095,
+    "sample": [
+      [
+        "6560211a19b47992c3666cc44a7e94c0",
+        1854
+      ],
+      [
+        "4a3ca9315b744ce9f8e9374361493884",
+        1806
+      ],
+      [
+        "cc419e0650a3c5ba77189a1882b7556a",
+        1706
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "question": "What is mean item price by seller_id?",
+    "groups": 3095,
+    "sample": [
+      [
+        "80ceebb4ee9b31afb6c6a916a574a1e2",
+        6729.0
+      ],
+      [
+        "ee27a8f15b1dded4d213a468ba4eb391",
+        6499.0
+      ],
+      [
+        "585175ec331ea177fa47199e39a6170a",
+        3549.0
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "question": "What is freight value by seller_id?",
+    "groups": 3095,
+    "sample": [
+      [
+        "7c67e1448b00f6e969d365cea6b010ab",
+        51612.55
+      ],
+      [
+        "1f50f920176fa81dab994f9023523100",
+        35165.770000000004
+      ],
+      [
+        "4a3ca9315b744ce9f8e9374361493884",
+        35067.04
+      ]
+    ]
+  },
+  {
+    "id": 51,
+    "question": "What is payment value by payment type?",
+    "groups": 5,
+    "sample": [
+      [
+        "credit_card",
+        12542084.19
+      ],
+      [
+        "boleto",
+        2869361.27
+      ],
+      [
+        "voucher",
+        379436.87
+      ]
+    ]
+  },
+  {
+    "id": 52,
+    "question": "What is payment records by payment type?",
+    "groups": 5,
+    "sample": [
+      [
+        "credit_card",
+        76795
+      ],
+      [
+        "boleto",
+        19784
+      ],
+      [
+        "voucher",
+        5775
+      ]
+    ]
+  },
+  {
+    "id": 53,
+    "question": "What is orders by payment type?",
+    "groups": 5,
+    "sample": [
+      [
+        "credit_card",
+        76505
+      ],
+      [
+        "boleto",
+        19784
+      ],
+      [
+        "voucher",
+        3866
+      ]
+    ]
+  },
+  {
+    "id": 54,
+    "question": "What is mean payment by payment type?",
+    "groups": 5,
+    "sample": [
+      [
+        "credit_card",
+        163.31902063936454
+      ],
+      [
+        "boleto",
+        145.03443540234534
+      ],
+      [
+        "debit_card",
+        142.57017004578157
+      ]
+    ]
+  },
+  {
+    "id": 55,
+    "question": "What is mean installments by payment type?",
+    "groups": 5,
+    "sample": [
+      [
+        "credit_card",
+        3.507155413763917
+      ],
+      [
+        "voucher",
+        1.0
+      ],
+      [
+        "not_defined",
+        1.0
+      ]
+    ]
+  }
+]

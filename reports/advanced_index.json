@@ -1,0 +1,1807 @@
+[
+  {
+    "id": 56,
+    "question": "What is cancellation fraction by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.00568561872909699
+      ],
+      [
+        "1",
+        0.007100518646579402
+      ],
+      [
+        "2",
+        0.007016225020359581
+      ]
+    ]
+  },
+  {
+    "id": 57,
+    "question": "What is unavailable fraction by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.005100334448160535
+      ],
+      [
+        "1",
+        0.0062978513213139044
+      ],
+      [
+        "2",
+        0.00570068282904216
+      ]
+    ]
+  },
+  {
+    "id": 58,
+    "question": "What is delivery completion fraction by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.9728260869565217
+      ],
+      [
+        "1",
+        0.969436897999506
+      ],
+      [
+        "2",
+        0.9711833615235231
+      ]
+    ]
+  },
+  {
+    "id": 59,
+    "question": "What is mean freight charge by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        22.64801312247645
+      ],
+      [
+        "1",
+        23.009790266367936
+      ],
+      [
+        "2",
+        22.7136813846251
+      ]
+    ]
+  },
+  {
+    "id": 60,
+    "question": "What is mean recorded payment by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        156.55989632107025
+      ],
+      [
+        "1",
+        161.9201018770067
+      ],
+      [
+        "2",
+        160.41740462319112
+      ]
+    ]
+  },
+  {
+    "id": 61,
+    "question": "What is freight to merchandise ratio by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.16940990136727987
+      ],
+      [
+        "1",
+        0.16573392355595137
+      ],
+      [
+        "2",
+        0.16550325675884278
+      ]
+    ]
+  },
+  {
+    "id": 62,
+    "question": "What is mean basket units by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        1.1285329744279946
+      ],
+      [
+        "1",
+        1.1446975354742346
+      ],
+      [
+        "2",
+        1.1519802918324806
+      ]
+    ]
+  },
+  {
+    "id": 63,
+    "question": "What is share with low reviews by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.14312158182583087
+      ],
+      [
+        "1",
+        0.14518943170488535
+      ],
+      [
+        "2",
+        0.14609222229231061
+      ]
+    ]
+  },
+  {
+    "id": 64,
+    "question": "What is share with high reviews by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.7743374000841396
+      ],
+      [
+        "1",
+        0.7741151545363908
+      ],
+      [
+        "2",
+        0.7745537122311235
+      ]
+    ]
+  },
+  {
+    "id": 65,
+    "question": "What is review coverage by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.9937290969899666
+      ],
+      [
+        "1",
+        0.9908619412200543
+      ],
+      [
+        "2",
+        0.9931090647121469
+      ]
+    ]
+  },
+  {
+    "id": 66,
+    "question": "What is late fraction among delivered by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.0748796423658872
+      ],
+      [
+        "1",
+        0.09050378956754347
+      ],
+      [
+        "2",
+        0.08489227196490776
+      ]
+    ]
+  },
+  {
+    "id": 67,
+    "question": "What is mean delivered transit days by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        11.957633492894761
+      ],
+      [
+        "1",
+        11.998223873155048
+      ],
+      [
+        "2",
+        12.075733265600139
+      ]
+    ]
+  },
+  {
+    "id": 68,
+    "question": "What is share delivered within seven days by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.2874828060522696
+      ],
+      [
+        "1",
+        0.2603018915992612
+      ],
+      [
+        "2",
+        0.28899496839117533
+      ]
+    ]
+  },
+  {
+    "id": 69,
+    "question": "What is share delivered after 30 days by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.04719738651994498
+      ],
+      [
+        "1",
+        0.04757658747850455
+      ],
+      [
+        "2",
+        0.04244613598245388
+      ]
+    ]
+  },
+  {
+    "id": 70,
+    "question": "What is mean approval hours by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        10.795326112179321
+      ],
+      [
+        "1",
+        9.311509410946917
+      ],
+      [
+        "2",
+        8.991721720138857
+      ]
+    ]
+  },
+  {
+    "id": 71,
+    "question": "What is mean carrier handoff days by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        2.3987884602970353
+      ],
+      [
+        "1",
+        2.3321599616618753
+      ],
+      [
+        "2",
+        2.4735372679135126
+      ]
+    ]
+  },
+  {
+    "id": 72,
+    "question": "What is mean carrier transit days by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        9.116047390034785
+      ],
+      [
+        "1",
+        9.290209398385784
+      ],
+      [
+        "2",
+        9.234302130817248
+      ]
+    ]
+  },
+  {
+    "id": 73,
+    "question": "What is share with payment discrepancy above one BRL by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.0028600269179004036
+      ],
+      [
+        "1",
+        0.0023027134677620115
+      ],
+      [
+        "2",
+        0.002589855347103784
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "question": "What is mean payment discrepancy by purchase weekday?",
+    "rows": 7,
+    "sample": [
+      [
+        "0",
+        0.03560733512785942
+      ],
+      [
+        "1",
+        0.0325454319143635
+      ],
+      [
+        "2",
+        0.023812140736528913
+      ]
+    ]
+  },
+  {
+    "id": 75,
+    "question": "What is cancellation fraction by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.007101086048454469
+      ],
+      [
+        "01",
+        0.007692307692307693
+      ],
+      [
+        "02",
+        0.00392156862745098
+      ]
+    ]
+  },
+  {
+    "id": 76,
+    "question": "What is unavailable fraction by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.006265664160401002
+      ],
+      [
+        "01",
+        0.005982905982905983
+      ],
+      [
+        "02",
+        0.00980392156862745
+      ]
+    ]
+  },
+  {
+    "id": 77,
+    "question": "What is delivery completion fraction by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.9695071010860484
+      ],
+      [
+        "01",
+        0.9683760683760684
+      ],
+      [
+        "02",
+        0.9725490196078431
+      ]
+    ]
+  },
+  {
+    "id": 78,
+    "question": "What is mean freight charge by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        22.792653490328007
+      ],
+      [
+        "01",
+        21.16529411764706
+      ],
+      [
+        "02",
+        21.174356435643563
+      ]
+    ]
+  },
+  {
+    "id": 79,
+    "question": "What is mean recorded payment by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        156.4034544695071
+      ],
+      [
+        "01",
+        150.400358974359
+      ],
+      [
+        "02",
+        129.81758823529412
+      ]
+    ]
+  },
+  {
+    "id": 80,
+    "question": "What is freight to merchandise ratio by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.17107908998975027
+      ],
+      [
+        "01",
+        0.1631009055813698
+      ],
+      [
+        "02",
+        0.1950111803090875
+      ]
+    ]
+  },
+  {
+    "id": 81,
+    "question": "What is mean basket units by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        1.1425567703952901
+      ],
+      [
+        "01",
+        1.1150519031141868
+      ],
+      [
+        "02",
+        1.1564356435643564
+      ]
+    ]
+  },
+  {
+    "id": 82,
+    "question": "What is share with low reviews by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.1694843617920541
+      ],
+      [
+        "01",
+        0.1763180639585134
+      ],
+      [
+        "02",
+        0.17261904761904762
+      ]
+    ]
+  },
+  {
+    "id": 83,
+    "question": "What is share with high reviews by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.742603550295858
+      ],
+      [
+        "01",
+        0.7571305099394987
+      ],
+      [
+        "02",
+        0.751984126984127
+      ]
+    ]
+  },
+  {
+    "id": 84,
+    "question": "What is review coverage by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.9883040935672515
+      ],
+      [
+        "01",
+        0.9888888888888889
+      ],
+      [
+        "02",
+        0.9882352941176471
+      ]
+    ]
+  },
+  {
+    "id": 85,
+    "question": "What is late fraction among delivered by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.09004739336492891
+      ],
+      [
+        "01",
+        0.08384819064430715
+      ],
+      [
+        "02",
+        0.07056451612903226
+      ]
+    ]
+  },
+  {
+    "id": 86,
+    "question": "What is mean delivered transit days by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        13.317255802495731
+      ],
+      [
+        "01",
+        12.918099655535942
+      ],
+      [
+        "02",
+        12.676437775350957
+      ]
+    ]
+  },
+  {
+    "id": 87,
+    "question": "What is share delivered within seven days by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.27358897027143475
+      ],
+      [
+        "01",
+        0.27714033539276256
+      ],
+      [
+        "02",
+        0.27419354838709675
+      ]
+    ]
+  },
+  {
+    "id": 88,
+    "question": "What is share delivered after 30 days by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.06247307195174494
+      ],
+      [
+        "01",
+        0.05472197705207414
+      ],
+      [
+        "02",
+        0.04838709677419355
+      ]
+    ]
+  },
+  {
+    "id": 89,
+    "question": "What is mean approval hours by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        13.437472489319596
+      ],
+      [
+        "01",
+        13.280914779784524
+      ],
+      [
+        "02",
+        14.259978758280768
+      ]
+    ]
+  },
+  {
+    "id": 90,
+    "question": "What is mean carrier handoff days by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        2.9922638268600985
+      ],
+      [
+        "01",
+        2.8397707544215076
+      ],
+      [
+        "02",
+        2.601967337967828
+      ]
+    ]
+  },
+  {
+    "id": 91,
+    "question": "What is mean carrier transit days by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        9.797878569919732
+      ],
+      [
+        "01",
+        9.554711240643778
+      ],
+      [
+        "02",
+        9.479657841430443
+      ]
+    ]
+  },
+  {
+    "id": 92,
+    "question": "What is share with payment discrepancy above one BRL by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.001682085786375105
+      ],
+      [
+        "01",
+        0.0034602076124567475
+      ],
+      [
+        "02",
+        0.0039603960396039604
+      ]
+    ]
+  },
+  {
+    "id": 93,
+    "question": "What is mean payment discrepancy by purchase hour?",
+    "rows": 24,
+    "sample": [
+      [
+        "00",
+        0.01975189234650919
+      ],
+      [
+        "01",
+        0.04113321799307828
+      ],
+      [
+        "02",
+        0.08473267326732616
+      ]
+    ]
+  },
+  {
+    "id": 94,
+    "question": "What is cancellation fraction by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.003281285358678434
+      ],
+      [
+        "4+",
+        0.012435233160621761
+      ],
+      [
+        "missing",
+        0.21161290322580645
+      ]
+    ]
+  },
+  {
+    "id": 95,
+    "question": "What is unavailable fraction by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.00011314777098891151
+      ],
+      [
+        "4+",
+        0.0
+      ],
+      [
+        "missing",
+        0.7780645161290323
+      ]
+    ]
+  },
+  {
+    "id": 96,
+    "question": "What is delivery completion fraction by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.9841593120615524
+      ],
+      [
+        "4+",
+        0.9709844559585492
+      ],
+      [
+        "missing",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 97,
+    "question": "What is mean freight charge by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        39.894880063362756
+      ],
+      [
+        "4+",
+        92.5959585492228
+      ],
+      [
+        "missing",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 98,
+    "question": "What is mean recorded payment by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        224.38184904379312
+      ],
+      [
+        "4+",
+        482.14250777202074
+      ],
+      [
+        "missing",
+        209.79606451612904
+      ]
+    ]
+  },
+  {
+    "id": 99,
+    "question": "What is freight to merchandise ratio by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.21629935372008088
+      ],
+      [
+        "4+",
+        0.23780081583246282
+      ],
+      [
+        "missing",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 100,
+    "question": "What is mean basket units by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        2.149581353247341
+      ],
+      [
+        "4+",
+        4.962694300518135
+      ],
+      [
+        "missing",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 101,
+    "question": "What is share with low reviews by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.2676201372997712
+      ],
+      [
+        "4+",
+        0.3526315789473684
+      ],
+      [
+        "missing",
+        0.7936507936507936
+      ]
+    ]
+  },
+  {
+    "id": 102,
+    "question": "What is share with high reviews by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.6360411899313501
+      ],
+      [
+        "4+",
+        0.5568421052631579
+      ],
+      [
+        "missing",
+        0.1349206349206349
+      ]
+    ]
+  },
+  {
+    "id": 103,
+    "question": "What is review coverage by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.9889115184430867
+      ],
+      [
+        "4+",
+        0.9844559585492227
+      ],
+      [
+        "missing",
+        0.9754838709677419
+      ]
+    ]
+  },
+  {
+    "id": 104,
+    "question": "What is late fraction among delivered by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.06564727523568636
+      ],
+      [
+        "4+",
+        0.061899679829242264
+      ],
+      [
+        "missing",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 105,
+    "question": "What is mean delivered transit days by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        11.79768463163094
+      ],
+      [
+        "4+",
+        12.119037684295822
+      ],
+      [
+        "missing",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 106,
+    "question": "What is share delivered within seven days by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.29512531616463555
+      ],
+      [
+        "4+",
+        0.27321237993596587
+      ],
+      [
+        "missing",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 107,
+    "question": "What is share delivered after 30 days by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.03518050126465854
+      ],
+      [
+        "4+",
+        0.03948772678762007
+      ],
+      [
+        "missing",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 108,
+    "question": "What is mean approval hours by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        11.043827562144072
+      ],
+      [
+        "4+",
+        15.161466896699963
+      ],
+      [
+        "missing",
+        25.75468512612657
+      ]
+    ]
+  },
+  {
+    "id": 109,
+    "question": "What is mean carrier handoff days by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        2.9770160088823117
+      ],
+      [
+        "4+",
+        3.5699368966728486
+      ],
+      [
+        "missing",
+        31.559895833488554
+      ]
+    ]
+  },
+  {
+    "id": 110,
+    "question": "What is mean carrier transit days by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        8.37666254209895
+      ],
+      [
+        "4+",
+        7.932557326865759
+      ],
+      [
+        "missing",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 111,
+    "question": "What is share with payment discrepancy above one BRL by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.0022632114971144054
+      ],
+      [
+        "4+",
+        0.002072538860103627
+      ],
+      [
+        "missing",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 112,
+    "question": "What is mean payment discrepancy by basket size?",
+    "rows": 4,
+    "sample": [
+      [
+        "2-3",
+        0.034916826977480254
+      ],
+      [
+        "4+",
+        0.16202072538860018
+      ],
+      [
+        "missing",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 113,
+    "question": "What is cancellation fraction by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.02699530516431925
+      ],
+      [
+        "single",
+        0.005725088346813607
+      ],
+      [
+        "two",
+        0.012568306010928962
+      ]
+    ]
+  },
+  {
+    "id": 114,
+    "question": "What is unavailable fraction by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.0035211267605633804
+      ],
+      [
+        "single",
+        0.006068808472701103
+      ],
+      [
+        "two",
+        0.007468123861566485
+      ]
+    ]
+  },
+  {
+    "id": 115,
+    "question": "What is delivery completion fraction by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.9553990610328639
+      ],
+      [
+        "single",
+        0.9707837892995629
+      ],
+      [
+        "two",
+        0.9626593806921676
+      ]
+    ]
+  },
+  {
+    "id": 116,
+    "question": "What is mean freight charge by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        23.68053012048193
+      ],
+      [
+        "single",
+        22.813655808116327
+      ],
+      [
+        "two",
+        22.86136540240518
+      ]
+    ]
+  },
+  {
+    "id": 117,
+    "question": "What is mean recorded payment by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        158.06023474178406
+      ],
+      [
+        "single",
+        161.81711110872413
+      ],
+      [
+        "two",
+        147.42356830601094
+      ]
+    ]
+  },
+  {
+    "id": 118,
+    "question": "What is freight to merchandise ratio by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.18530348064145036
+      ],
+      [
+        "single",
+        0.16457647381940121
+      ],
+      [
+        "two",
+        0.18367152823368807
+      ]
+    ]
+  },
+  {
+    "id": 119,
+    "question": "What is mean basket units by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        1.2939759036144578
+      ],
+      [
+        "single",
+        1.136869664939252
+      ],
+      [
+        "two",
+        1.2014801110083255
+      ]
+    ]
+  },
+  {
+    "id": 120,
+    "question": "What is share with low reviews by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.10071090047393365
+      ],
+      [
+        "single",
+        0.14703653996016972
+      ],
+      [
+        "two",
+        0.1432775427625529
+      ]
+    ]
+  },
+  {
+    "id": 121,
+    "question": "What is share with high reviews by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.8139810426540285
+      ],
+      [
+        "single",
+        0.7703372586371114
+      ],
+      [
+        "two",
+        0.7665992275151738
+      ]
+    ]
+  },
+  {
+    "id": 122,
+    "question": "What is review coverage by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.9906103286384976
+      ],
+      [
+        "single",
+        0.9924059334686731
+      ],
+      [
+        "two",
+        0.9903460837887067
+      ]
+    ]
+  },
+  {
+    "id": 123,
+    "question": "What is late fraction among delivered by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.06511056511056511
+      ],
+      [
+        "single",
+        0.08185147890363059
+      ],
+      [
+        "two",
+        0.07114474929044466
+      ]
+    ]
+  },
+  {
+    "id": 124,
+    "question": "What is mean delivered transit days by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        11.864984899672399
+      ],
+      [
+        "single",
+        12.574885989139625
+      ],
+      [
+        "two",
+        12.37995913267809
+      ]
+    ]
+  },
+  {
+    "id": 125,
+    "question": "What is share delivered within seven days by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.2592137592137592
+      ],
+      [
+        "single",
+        0.2701862323090372
+      ],
+      [
+        "two",
+        0.2683065279091769
+      ]
+    ]
+  },
+  {
+    "id": 126,
+    "question": "What is share delivered after 30 days by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.028255528255528257
+      ],
+      [
+        "single",
+        0.047636963185092564
+      ],
+      [
+        "two",
+        0.042005676442762534
+      ]
+    ]
+  },
+  {
+    "id": 127,
+    "question": "What is mean approval hours by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        10.174921968538149
+      ],
+      [
+        "single",
+        10.45510195908288
+      ],
+      [
+        "two",
+        9.84142220189215
+      ]
+    ]
+  },
+  {
+    "id": 128,
+    "question": "What is mean carrier handoff days by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        2.8385247702137035
+      ],
+      [
+        "single",
+        2.796845260203208
+      ],
+      [
+        "two",
+        2.939785154759679
+      ]
+    ]
+  },
+  {
+    "id": 129,
+    "question": "What is mean carrier transit days by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        8.600687818498184
+      ],
+      [
+        "single",
+        9.354586698774494
+      ],
+      [
+        "two",
+        9.031868878993944
+      ]
+    ]
+  },
+  {
+    "id": 130,
+    "question": "What is share with payment discrepancy above one BRL by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.0024096385542168677
+      ],
+      [
+        "single",
+        0.002596559558584875
+      ],
+      [
+        "two",
+        0.0014801110083256244
+      ]
+    ]
+  },
+  {
+    "id": 131,
+    "question": "What is mean payment discrepancy by customer purchase frequency?",
+    "rows": 3,
+    "sample": [
+      [
+        "3+",
+        0.20834939759036278
+      ],
+      [
+        "single",
+        0.02921821919290222
+      ],
+      [
+        "two",
+        -0.000588344125809916
+      ]
+    ]
+  },
+  {
+    "id": 132,
+    "question": "What is cancellation fraction by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.00528818164176208
+      ],
+      [
+        "50-149",
+        0.004087072412261217
+      ],
+      [
+        "500+",
+        0.010162043394671794
+      ]
+    ]
+  },
+  {
+    "id": 133,
+    "question": "What is unavailable fraction by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.0001455462837182224
+      ],
+      [
+        "50-149",
+        2.2212350066637052e-05
+      ],
+      [
+        "500+",
+        0.00027464982147761604
+      ]
+    ]
+  },
+  {
+    "id": 134,
+    "question": "What is delivery completion fraction by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.9750145546283718
+      ],
+      [
+        "50-149",
+        0.9793425144380276
+      ],
+      [
+        "500+",
+        0.9612743751716561
+      ]
+    ]
+  },
+  {
+    "id": 135,
+    "question": "What is mean freight charge by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        31.318686202212305
+      ],
+      [
+        "50-149",
+        20.953659262549976
+      ],
+      [
+        "500+",
+        57.635108486679485
+      ]
+    ]
+  },
+  {
+    "id": 136,
+    "question": "What is mean recorded payment by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        275.307091500097
+      ],
+      [
+        "50-149",
+        115.12056620537994
+      ],
+      [
+        "500+",
+        988.7239494644328
+      ]
+    ]
+  },
+  {
+    "id": 137,
+    "question": "What is freight to merchandise ratio by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.1283888554913315
+      ],
+      [
+        "50-149",
+        0.22256862431448046
+      ],
+      [
+        "500+",
+        0.061905497999002954
+      ]
+    ]
+  },
+  {
+    "id": 138,
+    "question": "What is mean basket units by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        1.2697457791577722
+      ],
+      [
+        "50-149",
+        1.1221457130164372
+      ],
+      [
+        "500+",
+        1.4160944795385884
+      ]
+    ]
+  },
+  {
+    "id": 139,
+    "question": "What is share with low reviews by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.1678574924146031
+      ],
+      [
+        "50-149",
+        0.13744181883279627
+      ],
+      [
+        "500+",
+        0.19599666388657214
+      ]
+    ]
+  },
+  {
+    "id": 140,
+    "question": "What is share with high reviews by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.7504649114221396
+      ],
+      [
+        "50-149",
+        0.7798961689939133
+      ],
+      [
+        "500+",
+        0.737281067556297
+      ]
+    ]
+  },
+  {
+    "id": 141,
+    "question": "What is review coverage by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.9913642538327188
+      ],
+      [
+        "50-149",
+        0.9926254997778765
+      ],
+      [
+        "500+",
+        0.9879154078549849
+      ]
+    ]
+  },
+  {
+    "id": 142,
+    "question": "What is late fraction among delivered by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.08868318901164526
+      ],
+      [
+        "50-149",
+        0.08091003946831193
+      ],
+      [
+        "500+",
+        0.09314285714285714
+      ]
+    ]
+  },
+  {
+    "id": 143,
+    "question": "What is mean delivered transit days by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        13.543731192561626
+      ],
+      [
+        "50-149",
+        12.614904302155214
+      ],
+      [
+        "500+",
+        14.417170307539681
+      ]
+    ]
+  },
+  {
+    "id": 144,
+    "question": "What is share delivered within seven days by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.22942171792574897
+      ],
+      [
+        "50-149",
+        0.25720183278138187
+      ],
+      [
+        "500+",
+        0.204
+      ]
+    ]
+  },
+  {
+    "id": 145,
+    "question": "What is share delivered after 30 days by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.05927142430576291
+      ],
+      [
+        "50-149",
+        0.046273193303996735
+      ],
+      [
+        "500+",
+        0.07371428571428572
+      ]
+    ]
+  },
+  {
+    "id": 146,
+    "question": "What is mean approval hours by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        10.062018033325824
+      ],
+      [
+        "50-149",
+        9.827399162722092
+      ],
+      [
+        "500+",
+        12.861360355870953
+      ]
+    ]
+  },
+  {
+    "id": 147,
+    "question": "What is mean carrier handoff days by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        3.1705113755910754
+      ],
+      [
+        "50-149",
+        2.732062738326727
+      ],
+      [
+        "500+",
+        3.7462484867891432
+      ]
+    ]
+  },
+  {
+    "id": 148,
+    "question": "What is mean carrier transit days by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        9.958815557621156
+      ],
+      [
+        "50-149",
+        9.481736344225698
+      ],
+      [
+        "500+",
+        10.125749692461453
+      ]
+    ]
+  },
+  {
+    "id": 149,
+    "question": "What is share with payment discrepancy above one BRL by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.0016495245488065205
+      ],
+      [
+        "50-149",
+        0.002154645816210933
+      ],
+      [
+        "500+",
+        0.0005492996429552321
+      ]
+    ]
+  },
+  {
+    "id": 150,
+    "question": "What is mean payment discrepancy by merchandise value band?",
+    "rows": 5,
+    "sample": [
+      [
+        "150-499",
+        0.05223122452939923
+      ],
+      [
+        "50-149",
+        0.022823918789843172
+      ],
+      [
+        "500+",
+        0.07123592419664904
+      ]
+    ]
+  }
+]

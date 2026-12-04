@@ -1,0 +1,818 @@
+id,question,segment,value
+56,What is cancellation fraction by purchase weekday?,0,0.00568561872909699
+56,What is cancellation fraction by purchase weekday?,1,0.007100518646579402
+56,What is cancellation fraction by purchase weekday?,2,0.007016225020359581
+56,What is cancellation fraction by purchase weekday?,3,0.006172839506172839
+56,What is cancellation fraction by purchase weekday?,4,0.006774608766343743
+56,What is cancellation fraction by purchase weekday?,5,0.005098427984704716
+56,What is cancellation fraction by purchase weekday?,6,0.0056948654358409114
+57,What is unavailable fraction by purchase weekday?,0,0.005100334448160535
+57,What is unavailable fraction by purchase weekday?,1,0.0062978513213139044
+57,What is unavailable fraction by purchase weekday?,2,0.00570068282904216
+57,What is unavailable fraction by purchase weekday?,3,0.006622942386831276
+57,What is unavailable fraction by purchase weekday?,4,0.006097147889709369
+57,What is unavailable fraction by purchase weekday?,5,0.007151961478544116
+57,What is unavailable fraction by purchase weekday?,6,0.005603012767520897
+58,What is delivery completion fraction by purchase weekday?,0,0.9728260869565217
+58,What is delivery completion fraction by purchase weekday?,1,0.969436897999506
+58,What is delivery completion fraction by purchase weekday?,2,0.9711833615235231
+58,What is delivery completion fraction by purchase weekday?,3,0.9693930041152263
+58,What is delivery completion fraction by purchase weekday?,4,0.9703272136034145
+58,What is delivery completion fraction by purchase weekday?,5,0.9690553745928339
+58,What is delivery completion fraction by purchase weekday?,6,0.9695049141177551
+59,What is mean freight charge by purchase weekday?,0,22.64801312247645
+59,What is mean freight charge by purchase weekday?,1,23.009790266367936
+59,What is mean freight charge by purchase weekday?,2,22.7136813846251
+59,What is mean freight charge by purchase weekday?,3,22.87445964343598
+59,What is mean freight charge by purchase weekday?,4,22.745298176104924
+59,What is mean freight charge by purchase weekday?,5,22.81847378945865
+59,What is mean freight charge by purchase weekday?,6,22.94063904559327
+60,What is mean recorded payment by purchase weekday?,0,156.55989632107025
+60,What is mean recorded payment by purchase weekday?,1,161.9201018770067
+60,What is mean recorded payment by purchase weekday?,2,160.41740462319112
+60,What is mean recorded payment by purchase weekday?,3,160.30829861111113
+60,What is mean recorded payment by purchase weekday?,4,161.5544864498645
+60,What is mean recorded payment by purchase weekday?,5,163.3712080441864
+60,What is mean recorded payment by purchase weekday?,6,162.43480113897309
+61,What is freight to merchandise ratio by purchase weekday?,0,0.16940990136727987
+61,What is freight to merchandise ratio by purchase weekday?,1,0.16573392355595137
+61,What is freight to merchandise ratio by purchase weekday?,2,0.16550325675884278
+61,What is freight to merchandise ratio by purchase weekday?,3,0.1669179979394786
+61,What is freight to merchandise ratio by purchase weekday?,4,0.16494888393273135
+61,What is freight to merchandise ratio by purchase weekday?,5,0.16281080045408064
+61,What is freight to merchandise ratio by purchase weekday?,6,0.16492958902443186
+62,What is mean basket units by purchase weekday?,0,1.1285329744279946
+62,What is mean basket units by purchase weekday?,1,1.1446975354742346
+62,What is mean basket units by purchase weekday?,2,1.1519802918324806
+62,What is mean basket units by purchase weekday?,3,1.141004862236629
+62,What is mean basket units by purchase weekday?,4,1.1474144408771092
+62,What is mean basket units by purchase weekday?,5,1.145479217254678
+62,What is mean basket units by purchase weekday?,6,1.1253121242948303
+63,What is share with low reviews by purchase weekday?,0,0.14312158182583087
+63,What is share with low reviews by purchase weekday?,1,0.14518943170488535
+63,What is share with low reviews by purchase weekday?,2,0.14609222229231061
+63,What is share with low reviews by purchase weekday?,3,0.14109713396446635
+63,What is share with low reviews by purchase weekday?,4,0.14463091826988675
+63,What is share with low reviews by purchase weekday?,5,0.15712554359449632
+63,What is share with low reviews by purchase weekday?,6,0.14860853432282004
+64,What is share with high reviews by purchase weekday?,0,0.7743374000841396
+64,What is share with high reviews by purchase weekday?,1,0.7741151545363908
+64,What is share with high reviews by purchase weekday?,2,0.7745537122311235
+64,What is share with high reviews by purchase weekday?,3,0.7799896252107379
+64,What is share with high reviews by purchase weekday?,4,0.7685905307681812
+64,What is share with high reviews by purchase weekday?,5,0.7545448064447138
+64,What is share with high reviews by purchase weekday?,6,0.7647495361781076
+65,What is review coverage by purchase weekday?,0,0.9937290969899666
+65,What is review coverage by purchase weekday?,1,0.9908619412200543
+65,What is review coverage by purchase weekday?,2,0.9931090647121469
+65,What is review coverage by purchase weekday?,3,0.9916409465020576
+65,What is review coverage by purchase weekday?,4,0.993022152970666
+65,What is review coverage by purchase weekday?,5,0.9932729075201813
+65,What is review coverage by purchase weekday?,6,0.9901717644897584
+66,What is late fraction among delivered by purchase weekday?,0,0.0748796423658872
+66,What is late fraction among delivered by purchase weekday?,1,0.09050378956754347
+66,What is late fraction among delivered by purchase weekday?,2,0.08489227196490776
+66,What is late fraction among delivered by purchase weekday?,3,0.0780151253814515
+66,What is late fraction among delivered by purchase weekday?,4,0.07568775310710794
+66,What is late fraction among delivered by purchase weekday?,5,0.08447822274188833
+66,What is late fraction among delivered by purchase weekday?,6,0.07598294647086688
+67,What is mean delivered transit days by purchase weekday?,0,11.957633492894761
+67,What is mean delivered transit days by purchase weekday?,1,11.998223873155048
+67,What is mean delivered transit days by purchase weekday?,2,12.075733265600139
+67,What is mean delivered transit days by purchase weekday?,3,12.44299468455619
+67,What is mean delivered transit days by purchase weekday?,4,12.740592255278075
+67,What is mean delivered transit days by purchase weekday?,5,13.57335473741975
+67,What is mean delivered transit days by purchase weekday?,6,13.362731422267839
+68,What is share delivered within seven days by purchase weekday?,0,0.2874828060522696
+68,What is share delivered within seven days by purchase weekday?,1,0.2603018915992612
+68,What is share delivered within seven days by purchase weekday?,2,0.28899496839117533
+68,What is share delivered within seven days by purchase weekday?,3,0.28545840520100835
+68,What is share delivered within seven days by purchase weekday?,4,0.2690266722524787
+68,What is share delivered within seven days by purchase weekday?,5,0.2315112540192926
+68,What is share delivered within seven days by purchase weekday?,6,0.26631927996210325
+69,What is share delivered after 30 days by purchase weekday?,0,0.04719738651994498
+69,What is share delivered after 30 days by purchase weekday?,1,0.04757658747850455
+69,What is share delivered after 30 days by purchase weekday?,2,0.04244613598245388
+69,What is share delivered after 30 days by purchase weekday?,3,0.04424837468488789
+69,What is share delivered after 30 days by purchase weekday?,4,0.042033235581622676
+69,What is share delivered after 30 days by purchase weekday?,5,0.0519584916691026
+69,What is share delivered after 30 days by purchase weekday?,6,0.05836096636665088
+70,What is mean approval hours by purchase weekday?,0,10.795326112179321
+70,What is mean approval hours by purchase weekday?,1,9.311509410946917
+70,What is mean approval hours by purchase weekday?,2,8.991721720138857
+70,What is mean approval hours by purchase weekday?,3,8.713595424693244
+70,What is mean approval hours by purchase weekday?,4,8.778301685391625
+70,What is mean approval hours by purchase weekday?,5,13.448677486985186
+70,What is mean approval hours by purchase weekday?,6,14.477401153369332
+71,What is mean carrier handoff days by purchase weekday?,0,2.3987884602970353
+71,What is mean carrier handoff days by purchase weekday?,1,2.3321599616618753
+71,What is mean carrier handoff days by purchase weekday?,2,2.4735372679135126
+71,What is mean carrier handoff days by purchase weekday?,3,2.646977984956265
+71,What is mean carrier handoff days by purchase weekday?,4,3.01124854265445
+71,What is mean carrier handoff days by purchase weekday?,5,3.6598351318691575
+71,What is mean carrier handoff days by purchase weekday?,6,3.2789924743045815
+72,What is mean carrier transit days by purchase weekday?,0,9.116047390034785
+72,What is mean carrier transit days by purchase weekday?,1,9.290209398385784
+72,What is mean carrier transit days by purchase weekday?,2,9.234302130817248
+72,What is mean carrier transit days by purchase weekday?,3,9.457069219321115
+72,What is mean carrier transit days by purchase weekday?,4,9.373220113966807
+72,What is mean carrier transit days by purchase weekday?,5,9.361449805024366
+72,What is mean carrier transit days by purchase weekday?,6,9.489665614958884
+73,What is share with payment discrepancy above one BRL by purchase weekday?,0,0.0028600269179004036
+73,What is share with payment discrepancy above one BRL by purchase weekday?,1,0.0023027134677620115
+73,What is share with payment discrepancy above one BRL by purchase weekday?,2,0.002589855347103784
+73,What is share with payment discrepancy above one BRL by purchase weekday?,3,0.0021393841166936793
+73,What is share with payment discrepancy above one BRL by purchase weekday?,4,0.0026642984014209592
+73,What is share with payment discrepancy above one BRL by purchase weekday?,5,0.002571061276960434
+73,What is share with payment discrepancy above one BRL by purchase weekday?,6,0.0027744381762693053
+74,What is mean payment discrepancy by purchase weekday?,0,0.03560733512785942
+74,What is mean payment discrepancy by purchase weekday?,1,0.0325454319143635
+74,What is mean payment discrepancy by purchase weekday?,2,0.023812140736528913
+74,What is mean payment discrepancy by purchase weekday?,3,0.02398249594813557
+74,What is mean payment discrepancy by purchase weekday?,4,0.029434348954775053
+74,What is mean payment discrepancy by purchase weekday?,5,0.03110698471646845
+74,What is mean payment discrepancy by purchase weekday?,6,0.028745953944325914
+75,What is cancellation fraction by purchase hour?,00,0.007101086048454469
+75,What is cancellation fraction by purchase hour?,01,0.007692307692307693
+75,What is cancellation fraction by purchase hour?,02,0.00392156862745098
+75,What is cancellation fraction by purchase hour?,03,0.007352941176470588
+75,What is cancellation fraction by purchase hour?,04,0.0
+75,What is cancellation fraction by purchase hour?,05,0.010638297872340425
+75,What is cancellation fraction by purchase hour?,06,0.013944223107569721
+75,What is cancellation fraction by purchase hour?,07,0.005686433793663688
+75,What is cancellation fraction by purchase hour?,08,0.005392652510953826
+75,What is cancellation fraction by purchase hour?,09,0.007105538140020898
+75,What is cancellation fraction by purchase hour?,10,0.007608871620527764
+75,What is cancellation fraction by purchase hour?,11,0.006384919428397689
+75,What is cancellation fraction by purchase hour?,12,0.006672226855713094
+75,What is cancellation fraction by purchase hour?,13,0.00613685179502915
+75,What is cancellation fraction by purchase hour?,14,0.006241437052823869
+75,What is cancellation fraction by purchase hour?,15,0.006817477533312674
+75,What is cancellation fraction by purchase hour?,16,0.006142322097378277
+75,What is cancellation fraction by purchase hour?,17,0.006178861788617886
+75,What is cancellation fraction by purchase hour?,18,0.0062402496099844
+75,What is cancellation fraction by purchase hour?,19,0.006018054162487462
+75,What is cancellation fraction by purchase hour?,20,0.006135959954787664
+75,What is cancellation fraction by purchase hour?,21,0.005468875663503297
+75,What is cancellation fraction by purchase hour?,22,0.006189821182943604
+75,What is cancellation fraction by purchase hour?,23,0.003880669415474169
+76,What is unavailable fraction by purchase hour?,00,0.006265664160401002
+76,What is unavailable fraction by purchase hour?,01,0.005982905982905983
+76,What is unavailable fraction by purchase hour?,02,0.00980392156862745
+76,What is unavailable fraction by purchase hour?,03,0.011029411764705883
+76,What is unavailable fraction by purchase hour?,04,0.0048543689320388345
+76,What is unavailable fraction by purchase hour?,05,0.005319148936170213
+76,What is unavailable fraction by purchase hour?,06,0.00398406374501992
+76,What is unavailable fraction by purchase hour?,07,0.00487408610885459
+76,What is unavailable fraction by purchase hour?,08,0.004044489383215369
+76,What is unavailable fraction by purchase hour?,09,0.008150470219435737
+76,What is unavailable fraction by purchase hour?,10,0.007608871620527764
+76,What is unavailable fraction by purchase hour?,11,0.005776831863788386
+76,What is unavailable fraction by purchase hour?,12,0.006171809841534612
+76,What is unavailable fraction by purchase hour?,13,0.007210800859159251
+76,What is unavailable fraction by purchase hour?,14,0.005632516364743492
+76,What is unavailable fraction by purchase hour?,15,0.006197706848466067
+76,What is unavailable fraction by purchase hour?,16,0.00599250936329588
+76,What is unavailable fraction by purchase hour?,17,0.006178861788617886
+76,What is unavailable fraction by purchase hour?,18,0.004506846940544288
+76,What is unavailable fraction by purchase hour?,19,0.007856904045469742
+76,What is unavailable fraction by purchase hour?,20,0.006297432585176813
+76,What is unavailable fraction by purchase hour?,21,0.0059514235161653535
+76,What is unavailable fraction by purchase hour?,22,0.003266850068775791
+76,What is unavailable fraction by purchase hour?,23,0.0063060878001455255
+77,What is delivery completion fraction by purchase hour?,00,0.9695071010860484
+77,What is delivery completion fraction by purchase hour?,01,0.9683760683760684
+77,What is delivery completion fraction by purchase hour?,02,0.9725490196078431
+77,What is delivery completion fraction by purchase hour?,03,0.9522058823529411
+77,What is delivery completion fraction by purchase hour?,04,0.9854368932038835
+77,What is delivery completion fraction by purchase hour?,05,0.9680851063829787
+77,What is delivery completion fraction by purchase hour?,06,0.952191235059761
+77,What is delivery completion fraction by purchase hour?,07,0.9740048740861088
+77,What is delivery completion fraction by purchase hour?,08,0.9797775530839231
+77,What is delivery completion fraction by purchase hour?,09,0.9711598746081505
+77,What is delivery completion fraction by purchase hour?,10,0.9677837137769144
+77,What is delivery completion fraction by purchase hour?,11,0.9706597750076011
+77,What is delivery completion fraction by purchase hour?,12,0.9679733110925771
+77,What is delivery completion fraction by purchase hour?,13,0.9679349493709727
+77,What is delivery completion fraction by purchase hour?,14,0.9716851880042624
+77,What is delivery completion fraction by purchase hour?,15,0.9682367524016114
+77,What is delivery completion fraction by purchase hour?,16,0.970187265917603
+77,What is delivery completion fraction by purchase hour?,17,0.9695934959349594
+77,What is delivery completion fraction by purchase hour?,18,0.968105390882302
+77,What is delivery completion fraction by purchase hour?,19,0.9697425610163825
+77,What is delivery completion fraction by purchase hour?,20,0.9699660907476183
+77,What is delivery completion fraction by purchase hour?,21,0.9715296766929388
+77,What is delivery completion fraction by purchase hour?,22,0.9730055020632737
+77,What is delivery completion fraction by purchase hour?,23,0.9738054814455493
+78,What is mean freight charge by purchase hour?,00,22.792653490328007
+78,What is mean freight charge by purchase hour?,01,21.16529411764706
+78,What is mean freight charge by purchase hour?,02,21.174356435643563
+78,What is mean freight charge by purchase hour?,03,21.541933085501856
+78,What is mean freight charge by purchase hour?,04,19.768243902439025
+78,What is mean freight charge by purchase hour?,05,20.21235294117647
+78,What is mean freight charge by purchase hour?,06,20.47948
+78,What is mean freight charge by purchase hour?,07,21.953990188062143
+78,What is mean freight charge by purchase hour?,08,22.723979626485566
+78,What is mean freight charge by purchase hour?,09,23.307729672650478
+78,What is mean freight charge by purchase hour?,10,23.01123527486911
+78,What is mean freight charge by purchase hour?,11,22.613180147058824
+78,What is mean freight charge by purchase hour?,12,23.357428955776022
+78,What is mean freight charge by purchase hour?,13,22.309492338647267
+78,What is mean freight charge by purchase hour?,14,23.37879773040945
+78,What is mean freight charge by purchase hour?,15,23.408111614819447
+78,What is mean freight charge by purchase hour?,16,23.37654345202173
+78,What is mean freight charge by purchase hour?,17,23.02339066339066
+78,What is mean freight charge by purchase hour?,18,23.162915721514572
+78,What is mean freight charge by purchase hour?,19,22.70743840701991
+78,What is mean freight charge by purchase hour?,20,23.022928059895833
+78,What is mean freight charge by purchase hour?,21,22.228063785008903
+78,What is mean freight charge by purchase hour?,22,22.552228936464086
+78,What is mean freight charge by purchase hour?,23,21.703615046409382
+79,What is mean recorded payment by purchase hour?,00,156.4034544695071
+79,What is mean recorded payment by purchase hour?,01,150.400358974359
+79,What is mean recorded payment by purchase hour?,02,129.81758823529412
+79,What is mean recorded payment by purchase hour?,03,154.09573529411765
+79,What is mean recorded payment by purchase hour?,04,138.75344660194173
+79,What is mean recorded payment by purchase hour?,05,139.44803191489362
+79,What is mean recorded payment by purchase hour?,06,134.82942231075697
+79,What is mean recorded payment by purchase hour?,07,148.34085296506905
+79,What is mean recorded payment by purchase hour?,08,156.10816312773846
+79,What is mean recorded payment by purchase hour?,09,167.16446394984325
+79,What is mean recorded payment by purchase hour?,10,160.83311154282015
+79,What is mean recorded payment by purchase hour?,11,157.26634235329888
+79,What is mean recorded payment by purchase hour?,12,166.14194027360693
+79,What is mean recorded payment by purchase hour?,13,158.00596041730591
+79,What is mean recorded payment by purchase hour?,14,168.94169279951285
+79,What is mean recorded payment by purchase hour?,15,164.70650449333746
+79,What is mean recorded payment by purchase hour?,16,164.87497078651685
+79,What is mean recorded payment by purchase hour?,17,160.62214959349592
+79,What is mean recorded payment by purchase hour?,18,166.69728029121165
+79,What is mean recorded payment by purchase hour?,19,162.065382815112
+79,What is mean recorded payment by purchase hour?,20,162.5647263038915
+79,What is mean recorded payment by purchase hour?,21,158.3407077368506
+79,What is mean recorded payment by purchase hour?,22,158.47099037138926
+79,What is mean recorded payment by purchase hour?,23,151.19035168566577
+80,What is freight to merchandise ratio by purchase hour?,00,0.17107908998975027
+80,What is freight to merchandise ratio by purchase hour?,01,0.1631009055813698
+80,What is freight to merchandise ratio by purchase hour?,02,0.1950111803090875
+80,What is freight to merchandise ratio by purchase hour?,03,0.16311786226699931
+80,What is freight to merchandise ratio by purchase hour?,04,0.16689557809023214
+80,What is freight to merchandise ratio by purchase hour?,05,0.16877080773297518
+80,What is freight to merchandise ratio by purchase hour?,06,0.17897666445095853
+80,What is freight to merchandise ratio by purchase hour?,07,0.17558928618607864
+80,What is freight to merchandise ratio by purchase hour?,08,0.17092577280291354
+80,What is freight to merchandise ratio by purchase hour?,09,0.16232336620250315
+80,What is freight to merchandise ratio by purchase hour?,10,0.16837065665057335
+80,What is freight to merchandise ratio by purchase hour?,11,0.16861935359887667
+80,What is freight to merchandise ratio by purchase hour?,12,0.1639644010496337
+80,What is freight to merchandise ratio by purchase hour?,13,0.16535047577988787
+80,What is freight to merchandise ratio by purchase hour?,14,0.1607663808050772
+80,What is freight to merchandise ratio by purchase hour?,15,0.1657819031155763
+80,What is freight to merchandise ratio by purchase hour?,16,0.16565890301988667
+80,What is freight to merchandise ratio by purchase hour?,17,0.16754778041370597
+80,What is freight to merchandise ratio by purchase hour?,18,0.16163145372687102
+80,What is freight to merchandise ratio by purchase hour?,19,0.1634169792127487
+80,What is freight to merchandise ratio by purchase hour?,20,0.16565771512463484
+80,What is freight to merchandise ratio by purchase hour?,21,0.16378674772258373
+80,What is freight to merchandise ratio by purchase hour?,22,0.16589024108893027
+80,What is freight to merchandise ratio by purchase hour?,23,0.16877202268277328
+81,What is mean basket units by purchase hour?,00,1.1425567703952901
+81,What is mean basket units by purchase hour?,01,1.1150519031141868
+81,What is mean basket units by purchase hour?,02,1.1564356435643564
+81,What is mean basket units by purchase hour?,03,1.1672862453531598
+81,What is mean basket units by purchase hour?,04,1.1902439024390243
+81,What is mean basket units by purchase hour?,05,1.1657754010695187
+81,What is mean basket units by purchase hour?,06,1.112
+81,What is mean basket units by purchase hour?,07,1.1259198691741619
+81,What is mean basket units by purchase hour?,08,1.1466893039049235
+81,What is mean basket units by purchase hour?,09,1.150791974656811
+81,What is mean basket units by purchase hour?,10,1.150850785340314
+81,What is mean basket units by purchase hour?,11,1.1384803921568627
+81,What is mean basket units by purchase hour?,12,1.146628552211199
+81,What is mean basket units by purchase hour?,13,1.1457978641077233
+81,What is mean basket units by purchase hour?,14,1.1600981444563718
+81,What is mean basket units by purchase hour?,15,1.1521025480694076
+81,What is mean basket units by purchase hour?,16,1.1546469523234761
+81,What is mean basket units by purchase hour?,17,1.1482391482391483
+81,What is mean basket units by purchase hour?,18,1.1429069970336765
+81,What is mean basket units by purchase hour?,19,1.1333108336145798
+81,What is mean basket units by purchase hour?,20,1.1189778645833333
+81,What is mean basket units by purchase hour?,21,1.1202849279585558
+81,What is mean basket units by purchase hour?,22,1.1293162983425415
+81,What is mean basket units by purchase hour?,23,1.1326331216414265
+82,What is share with low reviews by purchase hour?,00,0.1694843617920541
+82,What is share with low reviews by purchase hour?,01,0.1763180639585134
+82,What is share with low reviews by purchase hour?,02,0.17261904761904762
+82,What is share with low reviews by purchase hour?,03,0.11567164179104478
+82,What is share with low reviews by purchase hour?,04,0.18048780487804877
+82,What is share with low reviews by purchase hour?,05,0.1443850267379679
+82,What is share with low reviews by purchase hour?,06,0.17269076305220885
+82,What is share with low reviews by purchase hour?,07,0.13970588235294118
+82,What is share with low reviews by purchase hour?,08,0.1290650406504065
+82,What is share with low reviews by purchase hour?,09,0.13786571248158283
+82,What is share with low reviews by purchase hour?,10,0.14726530612244898
+82,What is share with low reviews by purchase hour?,11,0.1440807586417865
+82,What is share with low reviews by purchase hour?,12,0.15427321668909824
+82,What is share with low reviews by purchase hour?,13,0.14524103831891225
+82,What is share with low reviews by purchase hour?,14,0.14548238897396631
+82,What is share with low reviews by purchase hour?,15,0.14896939412866958
+82,What is share with low reviews by purchase hour?,16,0.1420377358490566
+82,What is share with low reviews by purchase hour?,17,0.14208456243854473
+82,What is share with low reviews by purchase hour?,18,0.15216631726065688
+82,What is share with low reviews by purchase hour?,19,0.15458530006743088
+82,What is share with low reviews by purchase hour?,20,0.14439199088393292
+82,What is share with low reviews by purchase hour?,21,0.14406229720960415
+82,What is share with low reviews by purchase hour?,22,0.13446543060128227
+82,What is share with low reviews by purchase hour?,23,0.1509664790800098
+83,What is share with high reviews by purchase hour?,00,0.742603550295858
+83,What is share with high reviews by purchase hour?,01,0.7571305099394987
+83,What is share with high reviews by purchase hour?,02,0.751984126984127
+83,What is share with high reviews by purchase hour?,03,0.7723880597014925
+83,What is share with high reviews by purchase hour?,04,0.7463414634146341
+83,What is share with high reviews by purchase hour?,05,0.7807486631016043
+83,What is share with high reviews by purchase hour?,06,0.7429718875502008
+83,What is share with high reviews by purchase hour?,07,0.7761437908496732
+83,What is share with high reviews by purchase hour?,08,0.7889566395663956
+83,What is share with high reviews by purchase hour?,09,0.7773100399915808
+83,What is share with high reviews by purchase hour?,10,0.7645714285714286
+83,What is share with high reviews by purchase hour?,11,0.7776078311410217
+83,What is share with high reviews by purchase hour?,12,0.7664872139973082
+83,What is share with high reviews by purchase hour?,13,0.7813658838071693
+83,What is share with high reviews by purchase hour?,14,0.7705972434915773
+83,What is share with high reviews by purchase hour?,15,0.7623360399750156
+83,What is share with high reviews by purchase hour?,16,0.7767547169811321
+83,What is share with high reviews by purchase hour?,17,0.7705670272041953
+83,What is share with high reviews by purchase hour?,18,0.7601327742837177
+83,What is share with high reviews by purchase hour?,19,0.7633175994605529
+83,What is share with high reviews by purchase hour?,20,0.7745401269737913
+83,What is share with high reviews by purchase hour?,21,0.7668721609344581
+83,What is share with high reviews by purchase hour?,22,0.7844394385721712
+83,What is share with high reviews by purchase hour?,23,0.7670663078052361
+84,What is review coverage by purchase hour?,00,0.9883040935672515
+84,What is review coverage by purchase hour?,01,0.9888888888888889
+84,What is review coverage by purchase hour?,02,0.9882352941176471
+84,What is review coverage by purchase hour?,03,0.9852941176470589
+84,What is review coverage by purchase hour?,04,0.9951456310679612
+84,What is review coverage by purchase hour?,05,0.9946808510638298
+84,What is review coverage by purchase hour?,06,0.9920318725099602
+84,What is review coverage by purchase hour?,07,0.9943135662063363
+84,What is review coverage by purchase hour?,08,0.9949443882709808
+84,What is review coverage by purchase hour?,09,0.9928944618599791
+84,What is review coverage by purchase hour?,10,0.9915816739517566
+84,What is review coverage by purchase hour?,11,0.993919124353907
+84,What is review coverage by purchase hour?,12,0.9914929107589658
+84,What is review coverage by purchase hour?,13,0.9929426204357165
+84,What is review coverage by purchase hour?,14,0.9940630232912163
+84,What is review coverage by purchase hour?,15,0.9922528664394175
+84,What is review coverage by purchase hour?,16,0.9925093632958801
+84,What is review coverage by purchase hour?,17,0.9921951219512195
+84,What is review coverage by purchase hour?,18,0.9921996879875195
+84,What is review coverage by purchase hour?,19,0.9916415914409896
+84,What is review coverage by purchase hour?,20,0.9919263684805425
+84,What is review coverage by purchase hour?,21,0.9914749879363037
+84,What is review coverage by purchase hour?,22,0.9922627235213205
+84,What is review coverage by purchase hour?,23,0.9912684938151831
+85,What is late fraction among delivered by purchase hour?,00,0.09004739336492891
+85,What is late fraction among delivered by purchase hour?,01,0.08384819064430715
+85,What is late fraction among delivered by purchase hour?,02,0.07056451612903226
+85,What is late fraction among delivered by purchase hour?,03,0.05791505791505792
+85,What is late fraction among delivered by purchase hour?,04,0.054187192118226604
+85,What is late fraction among delivered by purchase hour?,05,0.06593406593406594
+85,What is late fraction among delivered by purchase hour?,06,0.06918238993710692
+85,What is late fraction among delivered by purchase hour?,07,0.07839866555462886
+85,What is late fraction among delivered by purchase hour?,08,0.07464740282077743
+85,What is late fraction among delivered by purchase hour?,09,0.07639337206800086
+85,What is late fraction among delivered by purchase hour?,10,0.07393777183004349
+85,What is late fraction among delivered by purchase hour?,11,0.0768989819890368
+85,What is late fraction among delivered by purchase hour?,12,0.08514305411926922
+85,What is late fraction among delivered by purchase hour?,13,0.07941036614360437
+85,What is late fraction among delivered by purchase hour?,14,0.0824063919786934
+85,What is late fraction among delivered by purchase hour?,15,0.07937269963194112
+85,What is late fraction among delivered by purchase hour?,16,0.08154440154440154
+85,What is late fraction among delivered by purchase hour?,17,0.07767153162221103
+85,What is late fraction among delivered by purchase hour?,18,0.08057296329453895
+85,What is late fraction among delivered by purchase hour?,19,0.08533011549732805
+85,What is late fraction among delivered by purchase hour?,20,0.08190444481438322
+85,What is late fraction among delivered by purchase hour?,21,0.0890875972843186
+85,What is late fraction among delivered by purchase hour?,22,0.08501237186284906
+85,What is late fraction among delivered by purchase hour?,23,0.08794220229197808
+86,What is mean delivered transit days by purchase hour?,00,13.317255802495731
+86,What is mean delivered transit days by purchase hour?,01,12.918099655535942
+86,What is mean delivered transit days by purchase hour?,02,12.676437775350957
+86,What is mean delivered transit days by purchase hour?,03,12.448576880451881
+86,What is mean delivered transit days by purchase hour?,04,11.682573321474184
+86,What is mean delivered transit days by purchase hour?,05,12.043827775234025
+86,What is mean delivered transit days by purchase hour?,06,12.559076306390248
+86,What is mean delivered transit days by purchase hour?,07,12.04647310258549
+86,What is mean delivered transit days by purchase hour?,08,12.083551174368381
+86,What is mean delivered transit days by purchase hour?,09,12.402359061301995
+86,What is mean delivered transit days by purchase hour?,10,12.563231335111457
+86,What is mean delivered transit days by purchase hour?,11,12.381113899039995
+86,What is mean delivered transit days by purchase hour?,12,12.465325358752409
+86,What is mean delivered transit days by purchase hour?,13,12.46124110984895
+86,What is mean delivered transit days by purchase hour?,14,12.595926720136243
+86,What is mean delivered transit days by purchase hour?,15,12.679264578628876
+86,What is mean delivered transit days by purchase hour?,16,12.63005070963821
+86,What is mean delivered transit days by purchase hour?,17,12.463790721868069
+86,What is mean delivered transit days by purchase hour?,18,12.645600923439106
+86,What is mean delivered transit days by purchase hour?,19,12.662533437322429
+86,What is mean delivered transit days by purchase hour?,20,12.543131194547717
+86,What is mean delivered transit days by purchase hour?,21,12.618097673762518
+86,What is mean delivered transit days by purchase hour?,22,12.52611770411937
+86,What is mean delivered transit days by purchase hour?,23,12.797039542734687
+87,What is share delivered within seven days by purchase hour?,00,0.27358897027143475
+87,What is share delivered within seven days by purchase hour?,01,0.27714033539276256
+87,What is share delivered within seven days by purchase hour?,02,0.27419354838709675
+87,What is share delivered within seven days by purchase hour?,03,0.2625482625482625
+87,What is share delivered within seven days by purchase hour?,04,0.3054187192118227
+87,What is share delivered within seven days by purchase hour?,05,0.2802197802197802
+87,What is share delivered within seven days by purchase hour?,06,0.3060796645702306
+87,What is share delivered within seven days by purchase hour?,07,0.3035863219349458
+87,What is share delivered within seven days by purchase hour?,08,0.27691778465772277
+87,What is share delivered within seven days by purchase hour?,09,0.2711426726920594
+87,What is share delivered within seven days by purchase hour?,10,0.2614586818333891
+87,What is share delivered within seven days by purchase hour?,11,0.2648394675019577
+87,What is share delivered within seven days by purchase hour?,12,0.2750775594622544
+87,What is share delivered within seven days by purchase hour?,13,0.2569345379616421
+87,What is share delivered within seven days by purchase hour?,14,0.2508224972583425
+87,What is share delivered within seven days by purchase hour?,15,0.25172027524403906
+87,What is share delivered within seven days by purchase hour?,16,0.25915057915057915
+87,What is share delivered within seven days by purchase hour?,17,0.26589498406307666
+87,What is share delivered within seven days by purchase hour?,18,0.26374216651745747
+87,What is share delivered within seven days by purchase hour?,19,0.27977934838820895
+87,What is share delivered within seven days by purchase hour?,20,0.2825037456300982
+87,What is share delivered within seven days by purchase hour?,21,0.29143897996357016
+87,What is share delivered within seven days by purchase hour?,22,0.28137150936726757
+87,What is share delivered within seven days by purchase hour?,23,0.28699551569506726
+88,What is share delivered after 30 days by purchase hour?,00,0.06247307195174494
+88,What is share delivered after 30 days by purchase hour?,01,0.05472197705207414
+88,What is share delivered after 30 days by purchase hour?,02,0.04838709677419355
+88,What is share delivered after 30 days by purchase hour?,03,0.03861003861003861
+88,What is share delivered after 30 days by purchase hour?,04,0.03940886699507389
+88,What is share delivered after 30 days by purchase hour?,05,0.03296703296703297
+88,What is share delivered after 30 days by purchase hour?,06,0.05450733752620545
+88,What is share delivered after 30 days by purchase hour?,07,0.045037531276063386
+88,What is share delivered after 30 days by purchase hour?,08,0.03990368077055383
+88,What is share delivered after 30 days by purchase hour?,09,0.04605121583817517
+88,What is share delivered after 30 days by purchase hour?,10,0.046503847440615594
+88,What is share delivered after 30 days by purchase hour?,11,0.04447924823805795
+88,What is share delivered after 30 days by purchase hour?,12,0.048086866597724924
+88,What is share delivered after 30 days by purchase hour?,13,0.04739261372642257
+88,What is share delivered after 30 days by purchase hour?,14,0.04449318502271659
+88,What is share delivered after 30 days by purchase hour?,15,0.04864778364538326
+88,What is share delivered after 30 days by purchase hour?,16,0.04370656370656371
+88,What is share delivered after 30 days by purchase hour?,17,0.04713974165408488
+88,What is share delivered after 30 days by purchase hour?,18,0.04709042076991943
+88,What is share delivered after 30 days by purchase hour?,19,0.048612308222720224
+88,What is share delivered after 30 days by purchase hour?,20,0.05060762443815549
+88,What is share delivered after 30 days by purchase hour?,21,0.05033946017552575
+88,What is share delivered after 30 days by purchase hour?,22,0.045952633439377874
+88,What is share delivered after 30 days by purchase hour?,23,0.04484304932735426
+89,What is mean approval hours by purchase hour?,00,13.437472489319596
+89,What is mean approval hours by purchase hour?,01,13.280914779784524
+89,What is mean approval hours by purchase hour?,02,14.259978758280768
+89,What is mean approval hours by purchase hour?,03,16.286758578478302
+89,What is mean approval hours by purchase hour?,04,15.250455771563846
+89,What is mean approval hours by purchase hour?,05,15.529555260223594
+89,What is mean approval hours by purchase hour?,06,11.645341412019564
+89,What is mean approval hours by purchase hour?,07,11.274757678079895
+89,What is mean approval hours by purchase hour?,08,10.694798636905807
+89,What is mean approval hours by purchase hour?,09,11.13557853404062
+89,What is mean approval hours by purchase hour?,10,10.701184620751237
+89,What is mean approval hours by purchase hour?,11,10.717888897369106
+89,What is mean approval hours by purchase hour?,12,10.388690562362044
+89,What is mean approval hours by purchase hour?,13,10.290883663703408
+89,What is mean approval hours by purchase hour?,14,10.190203133245554
+89,What is mean approval hours by purchase hour?,15,10.107941087515885
+89,What is mean approval hours by purchase hour?,16,9.94121435598976
+89,What is mean approval hours by purchase hour?,17,10.071104098845527
+89,What is mean approval hours by purchase hour?,18,10.600409524343762
+89,What is mean approval hours by purchase hour?,19,9.66738056717495
+89,What is mean approval hours by purchase hour?,20,10.00636975346603
+89,What is mean approval hours by purchase hour?,21,9.354314338119757
+89,What is mean approval hours by purchase hour?,22,9.836090692735016
+89,What is mean approval hours by purchase hour?,23,10.462361279698678
+90,What is mean carrier handoff days by purchase hour?,00,2.9922638268600985
+90,What is mean carrier handoff days by purchase hour?,01,2.8397707544215076
+90,What is mean carrier handoff days by purchase hour?,02,2.601967337967828
+90,What is mean carrier handoff days by purchase hour?,03,2.6504416491783593
+90,What is mean carrier handoff days by purchase hour?,04,2.793921114755886
+90,What is mean carrier handoff days by purchase hour?,05,2.7430207700916447
+90,What is mean carrier handoff days by purchase hour?,06,2.4182563066967213
+90,What is mean carrier handoff days by purchase hour?,07,2.48635560627436
+90,What is mean carrier handoff days by purchase hour?,08,2.6152073836689578
+90,What is mean carrier handoff days by purchase hour?,09,2.6782966726443687
+90,What is mean carrier handoff days by purchase hour?,10,2.7508599594472876
+90,What is mean carrier handoff days by purchase hour?,11,2.7408439685839254
+90,What is mean carrier handoff days by purchase hour?,12,2.8286373725566087
+90,What is mean carrier handoff days by purchase hour?,13,2.7854877567914733
+90,What is mean carrier handoff days by purchase hour?,14,2.7760612895398884
+90,What is mean carrier handoff days by purchase hour?,15,2.992279094733964
+90,What is mean carrier handoff days by purchase hour?,16,2.9037260868416146
+90,What is mean carrier handoff days by purchase hour?,17,2.915677749812946
+90,What is mean carrier handoff days by purchase hour?,18,2.821614705895669
+90,What is mean carrier handoff days by purchase hour?,19,2.8693357483586714
+90,What is mean carrier handoff days by purchase hour?,20,2.7249340785940217
+90,What is mean carrier handoff days by purchase hour?,21,2.7654082660096106
+90,What is mean carrier handoff days by purchase hour?,22,2.8232525186092823
+90,What is mean carrier handoff days by purchase hour?,23,2.7983476847289053
+91,What is mean carrier transit days by purchase hour?,00,9.797878569919732
+91,What is mean carrier transit days by purchase hour?,01,9.554711240643778
+91,What is mean carrier transit days by purchase hour?,02,9.479657841430443
+91,What is mean carrier transit days by purchase hour?,03,9.12997104248219
+91,What is mean carrier transit days by purchase hour?,04,8.232844770569447
+91,What is mean carrier transit days by purchase hour?,05,8.670369225656511
+91,What is mean carrier transit days by purchase hour?,06,9.675382842215079
+91,What is mean carrier transit days by purchase hour?,07,9.10125417014688
+91,What is mean carrier transit days by purchase hour?,08,9.028382091013508
+91,What is mean carrier transit days by purchase hour?,09,9.275509094879752
+91,What is mean carrier transit days by purchase hour?,10,9.36962446021441
+91,What is mean carrier transit days by purchase hour?,11,9.209220797442025
+91,What is mean carrier transit days by purchase hour?,12,9.21754045539949
+91,What is mean carrier transit days by purchase hour?,13,9.251065548626052
+91,What is mean carrier transit days by purchase hour?,14,9.39357579241772
+91,What is mean carrier transit days by purchase hour?,15,9.271409372223019
+91,What is mean carrier transit days by purchase hour?,16,9.31728927320157
+91,What is mean carrier transit days by purchase hour?,17,9.138513398430401
+91,What is mean carrier transit days by purchase hour?,18,9.426217323186789
+91,What is mean carrier transit days by purchase hour?,19,9.401837826120179
+91,What is mean carrier transit days by purchase hour?,20,9.405307828376786
+91,What is mean carrier transit days by purchase hour?,21,9.481062120582834
+91,What is mean carrier transit days by purchase hour?,22,9.29888231019954
+91,What is mean carrier transit days by purchase hour?,23,9.578438480364694
+92,What is share with payment discrepancy above one BRL by purchase hour?,00,0.001682085786375105
+92,What is share with payment discrepancy above one BRL by purchase hour?,01,0.0034602076124567475
+92,What is share with payment discrepancy above one BRL by purchase hour?,02,0.0039603960396039604
+92,What is share with payment discrepancy above one BRL by purchase hour?,03,0.011152416356877323
+92,What is share with payment discrepancy above one BRL by purchase hour?,04,0.0
+92,What is share with payment discrepancy above one BRL by purchase hour?,05,0.0053475935828877
+92,What is share with payment discrepancy above one BRL by purchase hour?,06,0.0
+92,What is share with payment discrepancy above one BRL by purchase hour?,07,0.003270645952575634
+92,What is share with payment discrepancy above one BRL by purchase hour?,08,0.0020373514431239388
+92,What is share with payment discrepancy above one BRL by purchase hour?,09,0.0019007391763463568
+92,What is share with payment discrepancy above one BRL by purchase hour?,10,0.0022905759162303663
+92,What is share with payment discrepancy above one BRL by purchase hour?,11,0.001838235294117647
+92,What is share with payment discrepancy above one BRL by purchase hour?,12,0.0023545240497813654
+92,What is share with payment discrepancy above one BRL by purchase hour?,13,0.002785946447918279
+92,What is share with payment discrepancy above one BRL by purchase hour?,14,0.002453611409293053
+92,What is share with payment discrepancy above one BRL by purchase hour?,15,0.002501172424574019
+92,What is share with payment discrepancy above one BRL by purchase hour?,16,0.002112251056125528
+92,What is share with payment discrepancy above one BRL by purchase hour?,17,0.0027846027846027844
+92,What is share with payment discrepancy above one BRL by purchase hour?,18,0.002442854650148316
+92,What is share with payment discrepancy above one BRL by purchase hour?,19,0.0020249746878164025
+92,What is share with payment discrepancy above one BRL by purchase hour?,20,0.0030924479166666665
+92,What is share with payment discrepancy above one BRL by purchase hour?,21,0.0030759268253197345
+92,What is share with payment discrepancy above one BRL by purchase hour?,22,0.0032803867403314916
+92,What is share with payment discrepancy above one BRL by purchase hour?,23,0.0031753786028334147
+93,What is mean payment discrepancy by purchase hour?,00,0.01975189234650919
+93,What is mean payment discrepancy by purchase hour?,01,0.04113321799307828
+93,What is mean payment discrepancy by purchase hour?,02,0.08473267326732616
+93,What is mean payment discrepancy by purchase hour?,03,0.10684014869888504
+93,What is mean payment discrepancy by purchase hour?,04,-4.8780487804929e-05
+93,What is mean payment discrepancy by purchase hour?,05,0.01598930481283194
+93,What is mean payment discrepancy by purchase hour?,06,-8.000000000034291e-05
+93,What is mean payment discrepancy by purchase hour?,07,0.03340964840555964
+93,What is mean payment discrepancy by purchase hour?,08,0.011575551782682393
+93,What is mean payment discrepancy by purchase hour?,09,0.03615205913410709
+93,What is mean payment discrepancy by purchase hour?,10,0.034178664921465415
+93,What is mean payment discrepancy by purchase hour?,11,0.03473805147058757
+93,What is mean payment discrepancy by purchase hour?,12,0.02256138580558334
+93,What is mean payment discrepancy by purchase hour?,13,0.04201826342671371
+93,What is mean payment discrepancy by purchase hour?,14,0.013504063793896147
+93,What is mean payment discrepancy by purchase hour?,15,0.02388307018915093
+93,What is mean payment discrepancy by purchase hour?,16,0.033341882920940986
+93,What is mean payment discrepancy by purchase hour?,17,0.02533660933660884
+93,What is mean payment discrepancy by purchase hour?,18,0.011626243238526192
+93,What is mean payment discrepancy by purchase hour?,19,0.010715491056361204
+93,What is mean payment discrepancy by purchase hour?,20,0.027127278645832944
+93,What is mean payment discrepancy by purchase hour?,21,0.04213210296260256
+93,What is mean payment discrepancy by purchase hour?,22,0.05679558011049696
+93,What is mean payment discrepancy by purchase hour?,23,0.027222765021983047
+94,What is cancellation fraction by basket size?,2-3,0.003281285358678434
+94,What is cancellation fraction by basket size?,4+,0.012435233160621761
+94,What is cancellation fraction by basket size?,missing,0.21161290322580645
+94,What is cancellation fraction by basket size?,single,0.004726376557172276
+95,What is unavailable fraction by basket size?,2-3,0.00011314777098891151
+95,What is unavailable fraction by basket size?,4+,0.0
+95,What is unavailable fraction by basket size?,missing,0.7780645161290323
+95,What is unavailable fraction by basket size?,single,5.6266387585384245e-05
+96,What is delivery completion fraction by basket size?,2-3,0.9841593120615524
+96,What is delivery completion fraction by basket size?,4+,0.9709844559585492
+96,What is delivery completion fraction by basket size?,missing,0.0
+96,What is delivery completion fraction by basket size?,single,0.9772683794155048
+97,What is mean freight charge by basket size?,2-3,39.894880063362756
+97,What is mean freight charge by basket size?,4+,92.5959585492228
+97,What is mean freight charge by basket size?,missing,
+97,What is mean freight charge by basket size?,single,20.368021448746948
+98,What is mean recorded payment by basket size?,2-3,224.38184904379312
+98,What is mean recorded payment by basket size?,4+,482.14250777202074
+98,What is mean recorded payment by basket size?,missing,209.79606451612904
+98,What is mean recorded payment by basket size?,single,150.77310297874257
+99,What is freight to merchandise ratio by basket size?,2-3,0.21629935372008088
+99,What is freight to merchandise ratio by basket size?,4+,0.23780081583246282
+99,What is freight to merchandise ratio by basket size?,missing,
+99,What is freight to merchandise ratio by basket size?,single,0.15622282574283158
+100,What is mean basket units by basket size?,2-3,2.149581353247341
+100,What is mean basket units by basket size?,4+,4.962694300518135
+100,What is mean basket units by basket size?,missing,
+100,What is mean basket units by basket size?,single,1.0
+101,What is share with low reviews by basket size?,2-3,0.2676201372997712
+101,What is share with low reviews by basket size?,4+,0.3526315789473684
+101,What is share with low reviews by basket size?,missing,0.7936507936507936
+101,What is share with low reviews by basket size?,single,0.1266619062191846
+102,What is share with high reviews by basket size?,2-3,0.6360411899313501
+102,What is share with high reviews by basket size?,4+,0.5568421052631579
+102,What is share with high reviews by basket size?,missing,0.1349206349206349
+102,What is share with high reviews by basket size?,single,0.7915717410769946
+103,What is review coverage by basket size?,2-3,0.9889115184430867
+103,What is review coverage by basket size?,4+,0.9844559585492227
+103,What is review coverage by basket size?,missing,0.9754838709677419
+103,What is review coverage by basket size?,single,0.9928429154991392
+104,What is late fraction among delivered by basket size?,2-3,0.06564727523568636
+104,What is late fraction among delivered by basket size?,4+,0.061899679829242264
+104,What is late fraction among delivered by basket size?,missing,
+104,What is late fraction among delivered by basket size?,single,0.08288132665399896
+105,What is mean delivered transit days by basket size?,2-3,11.79768463163094
+105,What is mean delivered transit days by basket size?,4+,12.119037684295822
+105,What is mean delivered transit days by basket size?,missing,
+105,What is mean delivered transit days by basket size?,single,12.639136341486303
+106,What is share delivered within seven days by basket size?,2-3,0.29512531616463555
+106,What is share delivered within seven days by basket size?,4+,0.27321237993596587
+106,What is share delivered within seven days by basket size?,missing,
+106,What is share delivered within seven days by basket size?,single,0.2674382449473139
+107,What is share delivered after 30 days by basket size?,2-3,0.03518050126465854
+107,What is share delivered after 30 days by basket size?,4+,0.03948772678762007
+107,What is share delivered after 30 days by basket size?,missing,
+107,What is share delivered after 30 days by basket size?,single,0.04844820636839984
+108,What is mean approval hours by basket size?,2-3,11.043827562144072
+108,What is mean approval hours by basket size?,4+,15.161466896699963
+108,What is mean approval hours by basket size?,missing,25.75468512612657
+108,What is mean approval hours by basket size?,single,10.196885590583724
+109,What is mean carrier handoff days by basket size?,2-3,2.9770160088823117
+109,What is mean carrier handoff days by basket size?,4+,3.5699368966728486
+109,What is mean carrier handoff days by basket size?,missing,31.559895833488554
+109,What is mean carrier handoff days by basket size?,single,2.7794114387369673
+110,What is mean carrier transit days by basket size?,2-3,8.37666254209895
+110,What is mean carrier transit days by basket size?,4+,7.932557326865759
+110,What is mean carrier transit days by basket size?,missing,
+110,What is mean carrier transit days by basket size?,single,9.441185650792756
+111,What is share with payment discrepancy above one BRL by basket size?,2-3,0.0022632114971144054
+111,What is share with payment discrepancy above one BRL by basket size?,4+,0.002072538860103627
+111,What is share with payment discrepancy above one BRL by basket size?,missing,
+111,What is share with payment discrepancy above one BRL by basket size?,single,0.0025657472738935213
+112,What is mean payment discrepancy by basket size?,2-3,0.034916826977480254
+112,What is mean payment discrepancy by basket size?,4+,0.16202072538860018
+112,What is mean payment discrepancy by basket size?,missing,
+112,What is mean payment discrepancy by basket size?,single,0.027069534001777546
+113,What is cancellation fraction by customer purchase frequency?,3+,0.02699530516431925
+113,What is cancellation fraction by customer purchase frequency?,single,0.005725088346813607
+113,What is cancellation fraction by customer purchase frequency?,two,0.012568306010928962
+114,What is unavailable fraction by customer purchase frequency?,3+,0.0035211267605633804
+114,What is unavailable fraction by customer purchase frequency?,single,0.006068808472701103
+114,What is unavailable fraction by customer purchase frequency?,two,0.007468123861566485
+115,What is delivery completion fraction by customer purchase frequency?,3+,0.9553990610328639
+115,What is delivery completion fraction by customer purchase frequency?,single,0.9707837892995629
+115,What is delivery completion fraction by customer purchase frequency?,two,0.9626593806921676
+116,What is mean freight charge by customer purchase frequency?,3+,23.68053012048193
+116,What is mean freight charge by customer purchase frequency?,single,22.813655808116327
+116,What is mean freight charge by customer purchase frequency?,two,22.86136540240518
+117,What is mean recorded payment by customer purchase frequency?,3+,158.06023474178406
+117,What is mean recorded payment by customer purchase frequency?,single,161.81711110872413
+117,What is mean recorded payment by customer purchase frequency?,two,147.42356830601094
+118,What is freight to merchandise ratio by customer purchase frequency?,3+,0.18530348064145036
+118,What is freight to merchandise ratio by customer purchase frequency?,single,0.16457647381940121
+118,What is freight to merchandise ratio by customer purchase frequency?,two,0.18367152823368807
+119,What is mean basket units by customer purchase frequency?,3+,1.2939759036144578
+119,What is mean basket units by customer purchase frequency?,single,1.136869664939252
+119,What is mean basket units by customer purchase frequency?,two,1.2014801110083255
+120,What is share with low reviews by customer purchase frequency?,3+,0.10071090047393365
+120,What is share with low reviews by customer purchase frequency?,single,0.14703653996016972
+120,What is share with low reviews by customer purchase frequency?,two,0.1432775427625529
+121,What is share with high reviews by customer purchase frequency?,3+,0.8139810426540285
+121,What is share with high reviews by customer purchase frequency?,single,0.7703372586371114
+121,What is share with high reviews by customer purchase frequency?,two,0.7665992275151738
+122,What is review coverage by customer purchase frequency?,3+,0.9906103286384976
+122,What is review coverage by customer purchase frequency?,single,0.9924059334686731
+122,What is review coverage by customer purchase frequency?,two,0.9903460837887067
+123,What is late fraction among delivered by customer purchase frequency?,3+,0.06511056511056511
+123,What is late fraction among delivered by customer purchase frequency?,single,0.08185147890363059
+123,What is late fraction among delivered by customer purchase frequency?,two,0.07114474929044466
+124,What is mean delivered transit days by customer purchase frequency?,3+,11.864984899672399
+124,What is mean delivered transit days by customer purchase frequency?,single,12.574885989139625
+124,What is mean delivered transit days by customer purchase frequency?,two,12.37995913267809
+125,What is share delivered within seven days by customer purchase frequency?,3+,0.2592137592137592
+125,What is share delivered within seven days by customer purchase frequency?,single,0.2701862323090372
+125,What is share delivered within seven days by customer purchase frequency?,two,0.2683065279091769
+126,What is share delivered after 30 days by customer purchase frequency?,3+,0.028255528255528257
+126,What is share delivered after 30 days by customer purchase frequency?,single,0.047636963185092564
+126,What is share delivered after 30 days by customer purchase frequency?,two,0.042005676442762534
+127,What is mean approval hours by customer purchase frequency?,3+,10.174921968538149
+127,What is mean approval hours by customer purchase frequency?,single,10.45510195908288
+127,What is mean approval hours by customer purchase frequency?,two,9.84142220189215
+128,What is mean carrier handoff days by customer purchase frequency?,3+,2.8385247702137035
+128,What is mean carrier handoff days by customer purchase frequency?,single,2.796845260203208
+128,What is mean carrier handoff days by customer purchase frequency?,two,2.939785154759679
+129,What is mean carrier transit days by customer purchase frequency?,3+,8.600687818498184
+129,What is mean carrier transit days by customer purchase frequency?,single,9.354586698774494
+129,What is mean carrier transit days by customer purchase frequency?,two,9.031868878993944
+130,What is share with payment discrepancy above one BRL by customer purchase frequency?,3+,0.0024096385542168677
+130,What is share with payment discrepancy above one BRL by customer purchase frequency?,single,0.002596559558584875
+130,What is share with payment discrepancy above one BRL by customer purchase frequency?,two,0.0014801110083256244
+131,What is mean payment discrepancy by customer purchase frequency?,3+,0.20834939759036278
+131,What is mean payment discrepancy by customer purchase frequency?,single,0.02921821919290222
+131,What is mean payment discrepancy by customer purchase frequency?,two,-0.000588344125809916
+132,What is cancellation fraction by merchandise value band?,150-499,0.00528818164176208
+132,What is cancellation fraction by merchandise value band?,50-149,0.004087072412261217
+132,What is cancellation fraction by merchandise value band?,500+,0.010162043394671794
+132,What is cancellation fraction by merchandise value band?,<50,0.0044568434661313916
+132,What is cancellation fraction by merchandise value band?,missing,0.21161290322580645
+133,What is unavailable fraction by merchandise value band?,150-499,0.0001455462837182224
+133,What is unavailable fraction by merchandise value band?,50-149,2.2212350066637052e-05
+133,What is unavailable fraction by merchandise value band?,500+,0.00027464982147761604
+133,What is unavailable fraction by merchandise value band?,<50,3.402170584833123e-05
+133,What is unavailable fraction by merchandise value band?,missing,0.7780645161290323
+134,What is delivery completion fraction by merchandise value band?,150-499,0.9750145546283718
+134,What is delivery completion fraction by merchandise value band?,50-149,0.9793425144380276
+134,What is delivery completion fraction by merchandise value band?,500+,0.9612743751716561
+134,What is delivery completion fraction by merchandise value band?,<50,0.9795189330793046
+134,What is delivery completion fraction by merchandise value band?,missing,0.0
+135,What is mean freight charge by merchandise value band?,150-499,31.318686202212305
+135,What is mean freight charge by merchandise value band?,50-149,20.953659262549976
+135,What is mean freight charge by merchandise value band?,500+,57.635108486679485
+135,What is mean freight charge by merchandise value band?,<50,15.418147518116557
+135,What is mean freight charge by merchandise value band?,missing,
+136,What is mean recorded payment by merchandise value band?,150-499,275.307091500097
+136,What is mean recorded payment by merchandise value band?,50-149,115.12056620537994
+136,What is mean recorded payment by merchandise value band?,500+,988.7239494644328
+136,What is mean recorded payment by merchandise value band?,<50,47.25933827782125
+136,What is mean recorded payment by merchandise value band?,missing,209.79606451612904
+137,What is freight to merchandise ratio by merchandise value band?,150-499,0.1283888554913315
+137,What is freight to merchandise ratio by merchandise value band?,50-149,0.22256862431448046
+137,What is freight to merchandise ratio by merchandise value band?,500+,0.061905497999002954
+137,What is freight to merchandise ratio by merchandise value band?,<50,0.48448260489723555
+137,What is freight to merchandise ratio by merchandise value band?,missing,
+138,What is mean basket units by merchandise value band?,150-499,1.2697457791577722
+138,What is mean basket units by merchandise value band?,50-149,1.1221457130164372
+138,What is mean basket units by merchandise value band?,500+,1.4160944795385884
+138,What is mean basket units by merchandise value band?,<50,1.047970605246147
+138,What is mean basket units by merchandise value band?,missing,
+139,What is share with low reviews by merchandise value band?,150-499,0.1678574924146031
+139,What is share with low reviews by merchandise value band?,50-149,0.13744181883279627
+139,What is share with low reviews by merchandise value band?,500+,0.19599666388657214
+139,What is share with low reviews by merchandise value band?,<50,0.12233714637988903
+139,What is share with low reviews by merchandise value band?,missing,0.7936507936507936
+140,What is share with high reviews by merchandise value band?,150-499,0.7504649114221396
+140,What is share with high reviews by merchandise value band?,50-149,0.7798961689939133
+140,What is share with high reviews by merchandise value band?,500+,0.737281067556297
+140,What is share with high reviews by merchandise value band?,<50,0.7907048427974519
+140,What is share with high reviews by merchandise value band?,missing,0.1349206349206349
+141,What is review coverage by merchandise value band?,150-499,0.9913642538327188
+141,What is review coverage by merchandise value band?,50-149,0.9926254997778765
+141,What is review coverage by merchandise value band?,500+,0.9879154078549849
+141,What is review coverage by merchandise value band?,<50,0.9933657673595754
+141,What is review coverage by merchandise value band?,missing,0.9754838709677419
+142,What is late fraction among delivered by merchandise value band?,150-499,0.08868318901164526
+142,What is late fraction among delivered by merchandise value band?,50-149,0.08091003946831193
+142,What is late fraction among delivered by merchandise value band?,500+,0.09314285714285714
+142,What is late fraction among delivered by merchandise value band?,<50,0.07471344216741924
+142,What is late fraction among delivered by merchandise value band?,missing,
+143,What is mean delivered transit days by merchandise value band?,150-499,13.543731192561626
+143,What is mean delivered transit days by merchandise value band?,50-149,12.614904302155214
+143,What is mean delivered transit days by merchandise value band?,500+,14.417170307539681
+143,What is mean delivered transit days by merchandise value band?,<50,11.557579080393783
+143,What is mean delivered transit days by merchandise value band?,missing,
+144,What is share delivered within seven days by merchandise value band?,150-499,0.22942171792574897
+144,What is share delivered within seven days by merchandise value band?,50-149,0.25720183278138187
+144,What is share delivered within seven days by merchandise value band?,500+,0.204
+144,What is share delivered within seven days by merchandise value band?,<50,0.32591177492184786
+144,What is share delivered within seven days by merchandise value band?,missing,
+145,What is share delivered after 30 days by merchandise value band?,150-499,0.05927142430576291
+145,What is share delivered after 30 days by merchandise value band?,50-149,0.046273193303996735
+145,What is share delivered after 30 days by merchandise value band?,500+,0.07371428571428572
+145,What is share delivered after 30 days by merchandise value band?,<50,0.03685307398402223
+145,What is share delivered after 30 days by merchandise value band?,missing,
+146,What is mean approval hours by merchandise value band?,150-499,10.062018033325824
+146,What is mean approval hours by merchandise value band?,50-149,9.827399162722092
+146,What is mean approval hours by merchandise value band?,500+,12.861360355870953
+146,What is mean approval hours by merchandise value band?,<50,10.944949083341669
+146,What is mean approval hours by merchandise value band?,missing,25.75468512612657
+147,What is mean carrier handoff days by merchandise value band?,150-499,3.1705113755910754
+147,What is mean carrier handoff days by merchandise value band?,50-149,2.732062738326727
+147,What is mean carrier handoff days by merchandise value band?,500+,3.7462484867891432
+147,What is mean carrier handoff days by merchandise value band?,<50,2.5461984187830975
+147,What is mean carrier handoff days by merchandise value band?,missing,31.559895833488554
+148,What is mean carrier transit days by merchandise value band?,150-499,9.958815557621156
+148,What is mean carrier transit days by merchandise value band?,50-149,9.481736344225698
+148,What is mean carrier transit days by merchandise value band?,500+,10.125749692461453
+148,What is mean carrier transit days by merchandise value band?,<50,8.563895421615822
+148,What is mean carrier transit days by merchandise value band?,missing,
+149,What is share with payment discrepancy above one BRL by merchandise value band?,150-499,0.0016495245488065205
+149,What is share with payment discrepancy above one BRL by merchandise value band?,50-149,0.002154645816210933
+149,What is share with payment discrepancy above one BRL by merchandise value band?,500+,0.0005492996429552321
+149,What is share with payment discrepancy above one BRL by merchandise value band?,<50,0.003980539584254755
+149,What is share with payment discrepancy above one BRL by merchandise value band?,missing,
+150,What is mean payment discrepancy by merchandise value band?,150-499,0.05223122452939923
+150,What is mean payment discrepancy by merchandise value band?,50-149,0.022823918789843172
+150,What is mean payment discrepancy by merchandise value band?,500+,0.07123592419664904
+150,What is mean payment discrepancy by merchandise value band?,<50,0.01724628312863691
+150,What is mean payment discrepancy by merchandise value band?,missing,

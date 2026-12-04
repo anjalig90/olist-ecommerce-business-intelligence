@@ -1,0 +1,49 @@
+order_status  orders         gmv
+   delivered   96478 13221498.11
+     shipped    1107   150727.44
+    canceled     625    95235.27
+ unavailable     609     2007.69
+    invoiced     314    61526.37
+  month  orders       gmv
+2016-09       4    267.36
+2016-10     324  49507.66
+2016-12       1     10.90
+2017-01     800 120312.87
+2017-02    1780 247303.02
+             category        gmv
+        health_beauty 1258681.34
+        watches_gifts 1205005.68
+       bed_bath_table 1036988.68
+       sports_leisure  988048.97
+computers_accessories  911954.32
+payment_type    payments
+ credit_card 12542084.19
+      boleto  2869361.27
+     voucher   379436.87
+  debit_card   217989.79
+ not_defined        0.00
+ late  reviewed_orders  mean_review
+  0.0            88163     4.294292
+  1.0             7661     2.566506
+{
+  "orders": 99441,
+  "delivered": 96478,
+  "unique_customers": 96096,
+  "gmv": 13591643.7,
+  "freight": 2251909.54,
+  "payments": 16008872.120000001,
+  "delivered_gmv": 13221498.11,
+  "late_rate_delivered_known": 0.08112366538820359,
+  "median_delivery_days": 10.217476851851853,
+  "repeat_customer_rate_delivered": 0.03000278497825575,
+  "late_review_mean": 2.566505678109907,
+  "on_time_review_mean": 4.294292012144172,
+  "late_review_n": 7661,
+  "on_time_review_n": 88163,
+  "mann_whitney_p": 0.0,
+  "forecast_naive_mae": 67532.38999999997,
+  "forecast_rolling3_mae": 82873.80444444448,
+  "orders_without_items": 775,
+  "orders_without_payments": 1,
+  "payment_minus_item_and_freight": 165318.88000000175
+}

@@ -13,7 +13,7 @@
   "on_time_review_mean": 4.294292012144172,
   "late_review_n": 7661,
   "on_time_review_n": 88163,
-  "mann_whitney_p": 0,
+  "mann_whitney_p": 0.0,
   "forecast_naive_mae": 67532.38999999997,
   "forecast_rolling3_mae": 82873.80444444448,
   "orders_without_items": 775,
