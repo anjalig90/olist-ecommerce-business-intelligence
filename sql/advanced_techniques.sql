@@ -1,4 +1,4 @@
--- A1 Monthly growth and trailing average; missing months remain missing.
+-- A1 Monthly growth and trailing average, missing months remain missing.
 WITH m AS (SELECT month,SUM(gmv) gmv FROM fact_order GROUP BY month), w AS (SELECT *,LAG(gmv) OVER(ORDER BY month) prior,AVG(gmv) OVER(ORDER BY month ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) trailing FROM m)
 SELECT *,100.0*(gmv-prior)/NULLIF(prior,0) growth_pct FROM w ORDER BY month;
 -- A2 Category Pareto contribution.
