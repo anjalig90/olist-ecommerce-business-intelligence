@@ -5,7 +5,7 @@ from pathlib import Path
 r=Path(__file__).resolve().parents[1]/'reports'
 st.set_page_config(page_title='Olist | Marketplace Intelligence',layout='wide')
 st.title('Olist | Marketplace Intelligence')
-st.caption('Brazilian marketplace • historical 2016–2018 • BRL • AI-assisted portfolio case study')
+st.caption('Brazilian marketplace • historical 2016–2018 • BRL • portfolio case study')
 m=json.loads((r/'metrics.json').read_text())
 for col,label,value in zip(st.columns(4),['Orders','Merchandise value','Delivered orders','Late delivery rate'],[f"{m['orders']:,}",f"R$ {m['gmv']/1e6:.2f}M",f"{m['delivered']:,}",f"{m['late_rate_delivered_known']:.2%}"]): col.metric(label,value)
 page=st.sidebar.radio('Explore',['Executive','Products','Geography','Payments','Customers','Forecast','Quality'])
