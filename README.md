@@ -3,7 +3,7 @@
 **SQL · Python · SQLite · Dimensional Modeling · Excel · Streamlit · Statistical Analysis**
 
 ## Executive summary
-A personal portfolio case study analyzing historical Brazilian marketplace transactions (2016–2018). The project converts nine relational CSV sources into a reproducible analytical database, 150 SQL metric-by-segment questions, two executed notebooks, management reports and an interactive dashboard application.
+A personal portfolio case study analyzing historical Brazilian marketplace transactions (2016–2018). The project converts nine relational CSV sources into a reproducible analytical database, 150 SQL metric-by-segment questions, five additional advanced SQL analyses, three executed notebooks, management reports and an interactive dashboard application.
 
 | Orders | Merchandise value | Recorded payments | Late delivery rate |
 |---:|---:|---:|---:|
@@ -67,6 +67,18 @@ Three facts at distinct grains, four unique dimension keys. Relationships are lo
 | Business recommendations | [Recommendations](docs/recommendations.md) |
 | Power BI implementation | [Guide](docs/power-bi.md) |
 | Reproducibility audit | [Audit](docs/audit.md) |
+
+## Advanced analytics and visual reporting
+
+- [Five advanced SQL analyses](sql/advanced_techniques.sql): window functions, Pareto contribution, seller ranking, cohort activity and reconciliation.
+- [150 business questions explained](docs/questions_explained.md)
+- [Source-column inventory](reports/source_dictionary.csv) and [analytical dictionary](docs/data_dictionary.md)
+- [Data lineage](docs/lineage.md)
+- [Executed visualization notebook](notebooks/visual_analysis.ipynb)
+- [Enhanced Excel dashboard](reports/management_enhanced.xlsx)
+- [Advanced validation](docs/advanced_validation.md)
+
+All five advanced result CSVs are published in reports/technique_1.csv through reports/technique_5.csv. The local execution recorded 1,688 result rows across these analyses. The dashboard source is published; live runtime and native Power BI validation remain outstanding.
 
 ## Reproduce locally
 Download the nine CSVs as a ZIP from the [original Olist dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Keep the raw ZIP outside Git.
