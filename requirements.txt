@@ -6,3 +6,7 @@ nbformat
 nbclient
 ipykernel
 openpyxl
+
+fastapi
+uvicorn
+httpx
