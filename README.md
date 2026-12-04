@@ -2,6 +2,12 @@
 
 **SQL · Python · SQLite · Dimensional Modeling · Excel · Streamlit · Statistical Analysis**
 
+## Interactive dashboard
+
+[![Open Streamlit dashboard](https://img.shields.io/badge/Streamlit-Open%20dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://olist-ecommerce-business-intelligence-auddbipr6q4wuerp8kwrzz.streamlit.app/)
+
+[Explore the deployed dashboard](https://olist-ecommerce-business-intelligence-auddbipr6q4wuerp8kwrzz.streamlit.app/) — ten business areas, interactive filters and downloadable reports. Deployment URL supplied by the project owner; independent live runtime verification and screenshots are pending.
+
 ## Executive summary
 A personal portfolio case study analyzing historical Brazilian marketplace transactions (2016–2018). The project converts nine relational CSV sources into a reproducible analytical database, 150 SQL metric-by-segment questions, five additional advanced SQL analyses, three executed notebooks, management reports and an interactive dashboard application.
 
