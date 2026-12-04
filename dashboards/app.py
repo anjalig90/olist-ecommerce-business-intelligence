@@ -17,7 +17,16 @@ if page=='Executive':
 elif page=='Finance':
  d=load('payments'); st.bar_chart(d.set_index('payment_type').value); show(d,'payments'); st.metric('Unresolved aggregate difference',f"R$ {m['payment_minus_item_and_freight']:,.2f}")
 elif page=='Customers':
- d=load('technique_4'); cohort=st.selectbox('First observed purchase month',d.cohort.unique()); d=d[d.cohort==cohort]; st.line_chart(d.set_index('month').retention_pct); show(d,'cohort'); st.caption('Observed periods only; absent activity periods not displayed.')
+ d=load('technique_4'); cohort=st.selectbox('First observed purchase month',d.cohort.unique()); d=d[d.cohort==cohort]; st.line_chart(d.set_index('month').retention_pct); show(d,'cohort'); st.caption('Observed periods only; absent activity periods not displayed in the line chart.')
+ full=load('technique_4')
+ matrix=full.pivot_table(index='cohort',columns='month',values='retention_pct',aggfunc='first')
+ st.subheader('Observed cohort retention matrix')
+ st.dataframe(matrix.style.background_gradient(cmap='Blues',axis=None) if False else matrix)
+ st.caption('Blank cells are not necessarily zero; see the complete cohort export for observed zero-activity periods.')
+ if (r/'cohort_complete.csv').exists():
+  complete=load('cohort_complete').pivot(index='cohort',columns='age_months',values='retention_pct')
+  st.dataframe(complete.style.format('{:.1f}').highlight_max(axis=0))
+ if (r/'rfm_percentile.csv').exists(): show(load('rfm_percentile'),'rfm_percentile')
 elif page=='Products':
  d=load('technique_2'); top=st.slider('Top categories',5,30,15); d=d.head(top); st.bar_chart(d.set_index('category').gmv); st.line_chart(d.set_index('category').cumulative_pct); show(d,'categories')
 elif page=='Sellers':
@@ -30,4 +39,10 @@ elif page=='Forecast':
  d=load('forecast_holdout'); st.line_chart(d.set_index('month')); show(d,'forecast'); st.caption('Three-month holdout only.')
 else:
  st.metric('Orders without items',m['orders_without_items']); st.metric('Orders without payments',m['orders_without_payments']); d=load('technique_5'); st.metric('Reconciliation exceptions',len(d)); show(d,'exceptions')
+if page=='Operations':
+ st.subheader('Delivery improvement scenario')
+ target=st.slider('Relative reduction in late deliveries (%)',0,50,15)
+ baseline=m['late_rate_delivered_known']
+ st.metric('Scenario late rate',f'{baseline*(1-target/100):.2%}')
+ st.caption('Illustrative scenario, not a forecast; assumes unchanged eligible order population.')
 st.caption('Global KPI cards are unfiltered. GMV is not corporate revenue or profit.')
