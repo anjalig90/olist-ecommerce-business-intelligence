@@ -122,3 +122,10 @@ The recorded local audit reports source total reconciliation, four dimension int
 
 ## Future improvements
 Daily calendar and conformed dimensions, explicit SQL constraints, incremental ingestion, data contracts, automated dashboard tests, expanded forecasting and a prospective retention experiment.
+
+## Portfolio and interview resources
+
+- [62-question analyst interview guide](docs/analyst-interview-guide.md)
+- [Portfolio website integration](docs/portfolio-integration.md)
+- [Dashboard validation run](https://github.com/anjalig90/olist-ecommerce-business-intelligence/actions/runs/47264908512)
+- [Enterprise validation run](https://github.com/anjalig90/olist-ecommerce-business-intelligence/actions/runs/47264908544)
