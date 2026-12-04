@@ -1,0 +1,5 @@
+archive.zip
+*.sqlite
+__pycache__/
+.venv/
+data/raw/
