@@ -1,0 +1,2 @@
+# Reproducibility audit
+Local rerun from original archive: ETL, source total reconciliation, four dimension checks, 55 initial and 95 additional queries passed. Result rows: 16,710 initial and 817 additional. Both notebooks re-executed. Existing Excel workbook opened with six worksheets. Streamlit source compiled; runtime unavailable. Native PBIX uncreated. No independent source checksum or redistribution license verification. The published repository is being assembled from the local package; full clean-clone validation has not been performed.
