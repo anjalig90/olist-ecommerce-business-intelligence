@@ -86,6 +86,14 @@ Three facts at distinct grains, four unique dimension keys. Relationships are lo
 
 All five advanced result CSVs are published in reports/technique_1.csv through reports/technique_5.csv. The local execution recorded 1,688 result rows across these analyses. The dashboard source is published; live runtime and native Power BI validation remain outstanding.
 
+## Enterprise extensions
+
+- [Operational guide](docs/enterprise.md): batch ETL, RFM, quality checks, SQL benchmark, FastAPI, template-based assistant and Docker.
+- [Proposed A/B experiment](docs/experiment.md)
+- [Business case study](docs/case-study.md)
+- [Career materials and presentation outlines](docs/career-materials.md)
+- [Enterprise CI](.github/workflows/enterprise.yml): synthetic database tests, API checks and Docker build. Full historical-data extension execution is pending.
+
 ## Reproduce locally
 Download the nine CSVs as a ZIP from the [original Olist dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Keep the raw ZIP outside Git.
 ```sh
@@ -98,7 +106,7 @@ streamlit run dashboards/app.py
 ```
 
 ## Validation and limitations
-The recorded local audit reports source total reconciliation, four dimension integrity checks, execution of 150 queries and two notebooks. The dashboard runtime, native PBIX and clean-clone reproducibility have not been validated. The data is historical; GMV is not corporate revenue or profit; missing values are not zeros. Forecast evaluation is limited to three months. This is a portfolio case study, not employment experience. Raw data is not redistributed.
+The recorded local audit reports source total reconciliation, four dimension integrity checks, execution of 150 queries and two notebooks. All ten dashboard sections passed automated smoke tests; live browser inspection, native PBIX and clean-clone ETL reproducibility remain pending. The data is historical; GMV is not corporate revenue or profit; missing values are not zeros. Forecast evaluation is limited to three months. This is a portfolio case study, not employment experience. Raw data is not redistributed.
 
 ## Future improvements
 Daily calendar and conformed dimensions, explicit SQL constraints, incremental ingestion, data contracts, automated dashboard tests, expanded forecasting and a prospective retention experiment.
