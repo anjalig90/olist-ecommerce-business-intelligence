@@ -1,0 +1,2 @@
+ # Learning and interview guide
+Reproduce ETL and reconcile source totals. Explain fact grain and join fanout, customer_unique_id versus customer_id, conditional averages and null denominators, window functions, Mann–Whitney association versus causality, chronological forecast evaluation and MAE. Explain why missing financial records should be flagged rather than imputed. Design a prospective randomized retention experiment. Improve date and seller dimensions and deployment monitoring.
